@@ -1,0 +1,16 @@
+{
+  "project": "Bheerkot Vision 2084, Sagar Thapa (Dolphin), mayoral candidate platform",
+  "structure": {
+    "index.html": "single-page public site (clean, bilingual headings)",
+    "src/styles/main.css": "plain document-style CSS",
+    "src/scripts/main.js": "mobile nav + ward-input note only",
+    "src/data/candidate.json": "candidate + sourced facts + not-claimed list",
+    "docs/BHEERKOT-VISION-2084.md": "full sector documentation (source of truth for copying to the website)"
+  },
+  "rules": [
+    "No invented figures, prices, percentages or dates on the public page.",
+    "Every statistic carries its source in the Facts & sources table.",
+    "Targets are labelled targets and baselined in Year 1.",
+    "No company product names advertised as municipal systems; procurement by open tender."
+  ]
+}

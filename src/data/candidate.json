@@ -1,0 +1,24 @@
+{
+  "candidate": "Sagar Thapa (Dolphin)",
+  "role": "Mayoral candidate, Bheerkot Municipality, election 2084 BS (exact date announced by Election Commission)",
+  "background": "AI engineer; founder of Quantum Leaf Automation (AI/automation company). Company gets no municipal contracts except by open tender.",
+  "plan": "docs/BHEERKOT-VISION-2084.md (10 sectors, website-ready text)",
+  "facts": {
+    "population_2021": 22645,
+    "population_source": "Bheerkot Municipality brief introduction; NSO Statistical Year Book 2025 (25,583 was 2011)",
+    "area_km2": 78.23,
+    "wards": 9,
+    "literacy_2021_percent": 82.87,
+    "declared": "1 Ashoj 2072 BS (18 Sep 2015), municipality Nepali page",
+    "tourism_anchor": "Swarek (Sirkot) Maidan, Ward 5, take-off 1,630 m, landing 732 m (Babu Adventures); Babu Adventures International Paragliding School HQ Bheerkot-5"
+  },
+  "budget_principle": "Capital/development >60%, recurrent <40%. Proposed shares only, no NPR total until confirmed from the municipal budget book.",
+  "not_claimed": [
+    "ward-level population/altitude/readiness figures",
+    "crop or honey prices",
+    "exact 2084 election date",
+    "municipal budget total in rupees",
+    "carbon-forestry notification or carbon income",
+    "product names for municipal systems (LeafOS/KrishiAI/WardWatch removed)"
+  ]
+}
