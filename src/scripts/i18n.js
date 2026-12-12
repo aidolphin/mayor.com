@@ -6,6 +6,14 @@
 var NE = {
   'Skip to content': 'सामग्रीमा जानुहोस्',
   'Search this site': 'यो साइट खोज्नुहोस्',
+  'Sectors you care about most (choose any)': 'सबैभन्दा महत्त्वपूर्ण क्षेत्रहरू (जेसुकै छान्नुहोस्)',
+  'Jobs and income': 'रोजगारी र आम्दानी',
+  'Agriculture and livestock': 'कृषि र पशुपालन',
+  'Roads and water': 'सडक र पानी',
+  'Health and insurance': 'स्वास्थ्य र बीमा',
+  'Tourism': 'पर्यटन',
+  'Digital services': 'डिजिटल सेवा',
+  'Women and youth': 'महिला र युवा',
   'Work near home': 'घर नजिकै काम',
   'Care close to home': 'नजिकै उपचार',
   'Every rupee published': 'हरेक रुपैयाँ सार्वजनिक',
@@ -578,7 +586,7 @@ var NE_META = 'भीरकोट नगरपालिकाका लागि
 
 function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
 
-var SELECTOR = '.skip-link, .nav-brand, .note, .nav-links a, .toc a, h1, h2, h3, h4, h5, p, li, td, th, label, option, .go, .kv .v, .kv .k, footer a, .bottom-bar a, .fact-row span, form button';
+var SELECTOR = '.skip-link, .nav-brand, .note, .nav-links a, .toc a, h1, h2, h3, h4, h5, p, li, td, th, label, legend, option, .go, .kv .v, .kv .k, footer a, .bottom-bar a, .fact-row span, form button';
 
 function collect() {
   var all = Array.prototype.slice.call(document.querySelectorAll(SELECTOR));
@@ -587,6 +595,7 @@ function collect() {
   var unmatched = [];
   all.forEach(function (el) {
     if (el.classList.contains('np') || el.closest('.lang-switch') || el.classList.contains('nav-toggle')) return;
+    if (el.querySelector && el.querySelector('input, select, textarea')) return;
     var p = el.parentElement, hasCandAncestor = false;
     while (p) { if (set.has(p)) { hasCandAncestor = true; break; } p = p.parentElement; }
     if (hasCandAncestor) return;
@@ -613,6 +622,10 @@ function applyLang(lang, items) {
     if (!el) return;
     if (!el.dataset.origPh) el.dataset.origPh = el.getAttribute('placeholder') || '';
     el.setAttribute('placeholder', lang === 'ne' ? NE_PLACEHOLDERS[id] : el.dataset.origPh);
+  });
+  document.querySelectorAll('.ms-text').forEach(function (el) {
+    if (!el.dataset.origMs) el.dataset.origMs = el.textContent.trim();
+    el.textContent = (lang === 'ne' && NE[el.dataset.origMs] !== undefined) ? NE[el.dataset.origMs] : el.dataset.origMs;
   });
   var meta = document.querySelector('meta[name="description"]');
   if (meta) {

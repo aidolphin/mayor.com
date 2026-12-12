@@ -105,9 +105,9 @@
         <a class="btn btn-plain" href="#input">Your ward priority</a>
       </div>
       <ul class="hero-chips" aria-label="Three things this plan puts first">
-        <li>Work near home</li>
-        <li>Care close to home</li>
-        <li>Every rupee published</li>
+        <li><a href="#s2">Work near home</a></li>
+        <li><a href="#s5">Care close to home</a></li>
+        <li><a href="#budget">Every rupee published</a></li>
       </ul>
       <div class="site-search">
         <label for="site-search-input">Search this site</label>
@@ -722,6 +722,19 @@
             <option>Ward 7</option><option>Ward 8</option><option>Ward 9</option>
           </select>
         </div>
+        <fieldset class="field multi-select">
+          <legend>Sectors you care about most (choose any)</legend>
+          <div class="options">
+            <label><input type="checkbox" name="wi-sectors" value="Education"> <span class="ms-text">Education</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Jobs and income"> <span class="ms-text">Jobs and income</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Agriculture and livestock"> <span class="ms-text">Agriculture and livestock</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Roads and water"> <span class="ms-text">Roads and water</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Health and insurance"> <span class="ms-text">Health and insurance</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Tourism"> <span class="ms-text">Tourism</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Digital services"> <span class="ms-text">Digital services</span></label>
+            <label><input type="checkbox" name="wi-sectors" value="Women and youth"> <span class="ms-text">Women and youth</span></label>
+          </div>
+        </fieldset>
         <div class="field">
           <label for="wi-message">Your ward's first priority *</label>
           <textarea id="wi-message" maxlength="2000" placeholder="e.g. The road to Tamuko Lake in Ward 8 is cut off every monsoon. The health post in Ward 3 has had no fever medicine for two months." required></textarea>

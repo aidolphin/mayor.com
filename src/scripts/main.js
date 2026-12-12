@@ -74,6 +74,15 @@ document.addEventListener('DOMContentLoaded', function () {
       }
       out.style.color = 'var(--ink-2)';
       out.textContent = '';
+      var picked = [];
+      var boxes = form.querySelectorAll('input[name="wi-sectors"]:checked');
+      for (var i = 0; i < boxes.length; i++) {
+        var lab = boxes[i].closest ? boxes[i].closest('label') : boxes[i].parentNode;
+        picked.push(lab ? lab.textContent.replace(/\s+/g, ' ').trim() : boxes[i].value);
+      }
+      var pickedText = picked.length ? (document.documentElement.lang === 'ne'
+        ? ' रोज्नुभएका क्षेत्र: ' + picked.join(', ') + '।'
+        : ' Sectors you picked: ' + picked.join(', ') + '.') : '';
       var strong = document.createElement('strong');
       if (document.documentElement.lang === 'ne') {
         strong.textContent = 'धन्यवाद।';
@@ -81,6 +90,7 @@ document.addEventListener('DOMContentLoaded', function () {
         out.appendChild(document.createTextNode(' तपाईंको टिप्पणी' +
           (ward ? ' (' + ward + ')' : '') +
           ' छलफलका लागि यहाँ टिपिएको छ। यो मस्यौदा पृष्ठले निवेदनहरू अझै भण्डारण वा पठाउँदैन, नगरपालिकामा यस्ता सन्देशहरू दर्ता नम्बरसहित वडा कार्यालयमा अभिलेख गरिनेछन्।'));
+        out.appendChild(document.createTextNode(pickedText));
       } else {
         strong.textContent = 'Thank you.';
         out.appendChild(strong);
@@ -88,6 +98,7 @@ document.addEventListener('DOMContentLoaded', function () {
           (ward ? ' for ' + ward : '') +
           ' is noted here for discussion. This draft page does not store or send submissions yet, ' +
           'in the municipality, messages like this would be logged at the ward office with a receipt number.'));
+        out.appendChild(document.createTextNode(pickedText));
       }
       form.reset();
     });
