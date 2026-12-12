@@ -380,6 +380,12 @@ document.addEventListener('DOMContentLoaded', function () {
     var e = document.getElementById('pin-current');
     if (e) e.textContent = pin ? ('Current PIN: ' + pin) : '';
   }
+  function pinShake() {
+    var c = document.getElementById('dash-lock');
+    c.classList.remove('shake');
+    void c.offsetWidth;
+    c.classList.add('shake');
+  }
   function startApp() {
     if (appStarted) return;
     appStarted = true;
@@ -429,8 +435,8 @@ document.addEventListener('DOMContentLoaded', function () {
     var pin = document.getElementById('pin-input').value || '';
     if (!stored || !stored.hash) {
       var again = document.getElementById('pin-confirm').value || '';
-      if (pin.length < 4) { msg.textContent = 'PIN too short.'; return; }
-      if (pin !== again) { msg.textContent = 'PINs do not match.'; return; }
+      if (pin.length < 4) { msg.textContent = 'PIN too short.'; pinShake(); return; }
+      if (pin !== again) { msg.textContent = 'PINs do not match.'; pinShake(); return; }
       storePin(pin).then(function () {
         msg.textContent = '';
         document.getElementById('pin-input').value = '';
@@ -442,7 +448,7 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
     pinHash(pin, stored.salt).then(function (hash) {
-      if (hash !== stored.hash) { msg.textContent = 'Wrong PIN.'; return; }
+      if (hash !== stored.hash) { msg.textContent = 'Wrong PIN.'; pinShake(); return; }
       var newPin = genPin();
       storePin(newPin).then(function () {
         document.getElementById('pin-input').value = '';

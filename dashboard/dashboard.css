@@ -1,7 +1,17 @@
 /* Separate candidate dashboard (/dashboard/): own layout, independent of the public site. */
 [hidden] { display: none !important; }
-#dash-lock { max-width: 340px; margin: 16vh auto 0; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem; }
-#dash-lock h1 { font-size: 1.3rem; margin-bottom: 0.8rem; }
+#dash-lock { width: min(92vw, 384px); margin: min(11vh, 96px) auto 0; background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--blue); border-radius: 18px; box-shadow: 0 14px 36px rgba(20, 32, 47, 0.14); padding: 1.7rem 1.4rem 1.4rem; text-align: center; }
+.pin-card-badge { width: 58px; height: 58px; margin: 0 auto 0.8rem; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; font-size: 1.25rem; display: flex; align-items: center; justify-content: center; letter-spacing: 0.04em; }
+#dash-lock h1 { font-size: 1.45rem; line-height: 1.2; margin: 0; }
+.pin-card-sub { color: var(--muted); font-size: 0.92rem; margin: 0.3rem 0 1.3rem; }
+#dash-lock .field { text-align: left; margin-bottom: 0.9rem; }
+#dash-lock .field label { font-weight: 700; color: var(--ink); margin-bottom: 0.35rem; display: block; }
+#pin-input, #pin-confirm { width: 100%; min-height: 56px; font-size: 1.5rem; letter-spacing: 0.35em; text-align: center; padding: 0.5rem 0.5rem 0.5rem calc(0.5rem + 0.35em); border: 2px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); }
+#pin-input:focus, #pin-confirm:focus { border-color: var(--blue); outline: none; box-shadow: 0 0 0 4px var(--blue-tint); }
+#pin-unlock { width: 100%; min-height: 52px; font-size: 1.05rem; margin-top: 0.4rem; }
+#pin-msg { color: var(--rose); font-weight: 700; min-height: 1.45em; margin-top: 0.7rem; }
+@keyframes pin-shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-7px); } 40% { transform: translateX(7px); } 60% { transform: translateX(-5px); } 80% { transform: translateX(5px); } }
+#dash-lock.shake { animation: pin-shake 0.4s ease; }
 .pin-box { margin-top: 1rem; }
 .pin-box label { color: #8fb4d9; font-size: 0.85rem; }
 .pin-box input { width: 120px; min-height: 40px; margin: 0.3rem 0.4rem 0.3rem 0; border-radius: 8px; border: 1px solid #33506f; background: #1b2c42; color: #fff; padding: 0.3rem 0.5rem; }
@@ -41,4 +51,4 @@ body { background: #eef2f7; }
   .admin-side-links { flex-direction: column; }
   .admin-main2 { margin: 0; padding: 2rem 2.2rem 3.5rem; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } #dash-lock.shake { animation: none; } }
