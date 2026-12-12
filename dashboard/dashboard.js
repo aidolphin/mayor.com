@@ -240,7 +240,76 @@ document.addEventListener('DOMContentLoaded', function () {
     a.click();
     a.remove();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
-    dashMsg('Downloaded. Replace src/data/campaign.json, then publish.');
+    dashMsg('Downloaded campaign.json.');
+  });
+
+  /* Publish campaign.json straight to GitHub with the Contents API.
+     The repo push triggers the Pages workflow, so the live site updates
+     itself. The token lives only in this browser's localStorage. */
+  var GH_TOKEN_KEY = 'bheerkot-gh-token-v1';
+  var GH_REPO = 'aidolphin/mayor.com';
+  var GH_PATH = 'src/data/campaign.json';
+  function ghMsg(t) { var e = document.getElementById('gh-msg'); if (e) e.textContent = t || ''; }
+  function ghToken() { try { return localStorage.getItem(GH_TOKEN_KEY) || ''; } catch (e) { return ''; } }
+  function b64enc(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+  function b64dec(b64) {
+    var bin = atob(String(b64 || '').replace(/\s/g, ''));
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+  function ghHeaders() {
+    return { 'Authorization': 'Bearer ' + ghToken(), 'Accept': 'application/vnd.github+json' };
+  }
+  document.getElementById('gh-save').addEventListener('click', function () {
+    var v = (document.getElementById('gh-token').value || '').trim();
+    if (v.length < 10) { ghMsg('Token too short.'); return; }
+    try { localStorage.setItem(GH_TOKEN_KEY, v); } catch (e) { /* ignore */ }
+    document.getElementById('gh-token').value = '';
+    ghMsg('Token saved on this device.');
+  });
+  document.getElementById('gh-clear').addEventListener('click', function () {
+    try { localStorage.removeItem(GH_TOKEN_KEY); } catch (e) { /* ignore */ }
+    document.getElementById('gh-token').value = '';
+    ghMsg('Token removed.');
+  });
+  var publishing = false;
+  document.getElementById('publish-btn').addEventListener('click', function () {
+    if (publishing) return;
+    if (!ghToken()) { ghMsg('Add GitHub token first.'); return; }
+    publishing = true;
+    ghMsg('Publishing…');
+    var payload = JSON.stringify({ note: 'Edited in the separate /dashboard/ area. Visit dates stay empty until fixed with local people.', visits: data.visits, posts: data.posts, social: data.social }, null, 2) + '\n';
+    var url = 'https://api.github.com/repos/' + GH_REPO + '/contents/' + GH_PATH;
+    fetch(url + '?ref=main', { headers: ghHeaders() }).then(function (r) {
+      if (!r.ok) throw new Error('Publish failed (' + r.status + ').');
+      return r.json();
+    }).then(function (cur) {
+      var same = false;
+      try { same = JSON.stringify(cleanData(JSON.parse(b64dec(cur.content)))) === JSON.stringify(data); } catch (e) { same = false; }
+      if (same) { publishing = false; ghMsg('Already published.'); return; }
+      return fetch(url, {
+        method: 'PUT',
+        headers: ghHeaders(),
+        body: JSON.stringify({ message: 'Update campaign data from dashboard', content: b64enc(payload), sha: cur.sha, branch: 'main' })
+      }).then(function (r) {
+        publishing = false;
+        if (!r.ok) { ghMsg('Publish failed (' + r.status + '). Check token.'); return; }
+        ghMsg('Published. Website updates in about a minute.');
+      });
+    }).catch(function (err) {
+      publishing = false;
+      if (err && String(err.message || '').indexOf('Publish failed') === 0) {
+        ghMsg(String(err.message) + ' Check token.');
+      } else {
+        ghMsg('Publish failed. Check connection and token.');
+      }
+    });
   });
   document.getElementById('import-file').addEventListener('change', function (e) {
     var file = e.target.files && e.target.files[0];
@@ -314,6 +383,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function startApp() {
     if (appStarted) return;
     appStarted = true;
+    if (ghToken()) ghMsg('Token saved on this device.');
     if (loadLocal()) { renderAll(); } else { loadPublished(); }
   }
   function openShell() {

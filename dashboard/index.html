@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <meta name="robots" content="noindex, nofollow"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'"/>
 <meta name="referrer" content="no-referrer"/>
 <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
 <meta name="theme-color" content="#14202f"/>
@@ -86,9 +86,20 @@
 
     <section id="publish" style="margin-top:1.6rem;">
       <h2>Publish</h2>
-      <p>Export, replace <code>src/data/campaign.json</code>, publish.</p>
+      <p>Publish sends visits, posts and social links to GitHub. The live website updates in about a minute.</p>
+      <div class="field">
+        <label for="gh-token">GitHub token</label>
+        <input type="password" id="gh-token" autocomplete="off" placeholder="Paste token once">
+      </div>
       <div class="dash-actions">
-        <button type="button" class="btn btn-solid" id="export-btn">Export</button>
+        <button type="button" class="btn btn-plain" id="gh-save">Save token</button>
+        <button type="button" class="btn btn-plain" id="gh-clear">Remove token</button>
+      </div>
+      <p id="gh-msg" aria-live="polite"></p>
+      <p style="font-size:0.85rem;">Token: GitHub → Settings → Developer settings → Fine-grained tokens → mayor.com repository → Contents: read/write.</p>
+      <div class="dash-actions">
+        <button type="button" class="btn btn-solid" id="publish-btn">Publish to website</button>
+        <button type="button" class="btn btn-plain" id="export-btn">Export</button>
         <label class="btn btn-plain" for="import-file" style="cursor:pointer;">Import</label>
         <input type="file" id="import-file" accept="application/json,.json" hidden>
         <button type="button" class="btn btn-plain" id="reset-btn">Reset</button>
