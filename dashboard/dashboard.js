@@ -263,10 +263,11 @@ document.addEventListener('DOMContentLoaded', function () {
     loadPublished();
   });
 
-  /* Optional device PIN lock. This only locks this browser on this device;
-     it is not server authentication and cannot protect a future backend. */
+  /* Device PIN lock: asked on every open of this dashboard. A correct PIN
+     unlocks once and immediately generates a new PIN for the next open; the
+     new PIN is shown in the sidebar while unlocked. Only a salted hash is
+     stored on this device. This is not server authentication. */
   var PIN_KEY = 'bheerkot-dashboard-pin-v1';
-  var PIN_SESS = 'bheerkot-dashboard-unlocked';
   var appStarted = false;
   function pinStored() {
     try { return JSON.parse(localStorage.getItem(PIN_KEY)); } catch (e) { return null; }
@@ -288,24 +289,46 @@ document.addEventListener('DOMContentLoaded', function () {
     else for (var i = 0; i < a.length; i++) a[i] = Math.floor(Math.random() * 256);
     return Array.prototype.map.call(a, function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
   }
+  function genPin() {
+    var n;
+    if (window.crypto && crypto.getRandomValues) {
+      var a = new Uint32Array(1);
+      crypto.getRandomValues(a);
+      n = a[0] % 1000000;
+    } else {
+      n = Math.floor(Math.random() * 1000000);
+    }
+    return ('000000' + n).slice(-6);
+  }
+  function storePin(pin) {
+    var salt = pinSalt();
+    return pinHash(pin, salt).then(function (hash) {
+      try { localStorage.setItem(PIN_KEY, JSON.stringify({ salt: salt, hash: hash })); } catch (e) { /* ignore */ }
+    });
+  }
+  function showCurrentPin(pin) {
+    var e = document.getElementById('pin-current');
+    if (e) e.textContent = pin ? ('Current PIN: ' + pin) : '';
+  }
   function startApp() {
     if (appStarted) return;
     appStarted = true;
     if (loadLocal()) { renderAll(); } else { loadPublished(); }
   }
+  function openShell() {
+    document.getElementById('dash-lock').hidden = true;
+    document.getElementById('dash-shell').hidden = false;
+    startApp();
+  }
   function gate() {
-    var shell = document.getElementById('dash-shell');
-    var lock = document.getElementById('dash-lock');
     var stored = pinStored();
-    var unlocked = false;
-    try { unlocked = sessionStorage.getItem(PIN_SESS) === '1'; } catch (e) { /* ignore */ }
-    if (stored && stored.hash && !unlocked) {
-      lock.hidden = false; shell.hidden = true;
+    if (stored && stored.hash) {
+      document.getElementById('dash-lock').hidden = false;
+      document.getElementById('dash-shell').hidden = true;
       var inp = document.getElementById('pin-input');
-      if (inp) inp.focus();
+      if (inp) { inp.value = ''; inp.focus(); }
     } else {
-      lock.hidden = true; shell.hidden = false;
-      startApp();
+      openShell();
     }
   }
   document.getElementById('pin-set').addEventListener('click', function () {
@@ -313,17 +336,21 @@ document.addEventListener('DOMContentLoaded', function () {
     var msg = document.getElementById('pin-msg2');
     var pin = inp.value || '';
     if (pin.length < 4) { msg.textContent = 'PIN too short.'; return; }
-    var salt = pinSalt();
-    pinHash(pin, salt).then(function (hash) {
-      try { localStorage.setItem(PIN_KEY, JSON.stringify({ salt: salt, hash: hash })); } catch (e) { /* ignore */ }
-      try { sessionStorage.setItem(PIN_SESS, '1'); } catch (e) { /* ignore */ }
+    storePin(pin).then(function () {
       inp.value = '';
+      showCurrentPin(pin);
       msg.textContent = 'PIN set.';
     });
   });
   document.getElementById('pin-clear').addEventListener('click', function () {
-    try { localStorage.removeItem(PIN_KEY); sessionStorage.removeItem(PIN_SESS); } catch (e) { /* ignore */ }
+    try { localStorage.removeItem(PIN_KEY); } catch (e) { /* ignore */ }
+    showCurrentPin('');
     document.getElementById('pin-msg2').textContent = 'PIN removed.';
+  });
+  document.getElementById('pin-forgot').addEventListener('click', function () {
+    try { localStorage.removeItem(PIN_KEY); } catch (e) { /* ignore */ }
+    showCurrentPin('');
+    gate();
   });
   document.getElementById('pin-unlock').addEventListener('click', unlock);
   document.getElementById('pin-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') unlock(); });
@@ -332,12 +359,15 @@ document.addEventListener('DOMContentLoaded', function () {
     var msg = document.getElementById('pin-msg');
     if (!stored || !stored.hash) { gate(); return; }
     pinHash(document.getElementById('pin-input').value || '', stored.salt).then(function (hash) {
-      if (hash === stored.hash) {
-        try { sessionStorage.setItem(PIN_SESS, '1'); } catch (e) { /* ignore */ }
-        gate();
-      } else {
-        msg.textContent = 'Wrong PIN.';
-      }
+      if (hash !== stored.hash) { msg.textContent = 'Wrong PIN.'; return; }
+      var newPin = genPin();
+      storePin(newPin).then(function () {
+        document.getElementById('pin-input').value = '';
+        msg.textContent = '';
+        openShell();
+        showCurrentPin(newPin);
+        document.getElementById('pin-msg2').textContent = 'Unlocked. New PIN for next open.';
+      });
     });
   }
   gate();
