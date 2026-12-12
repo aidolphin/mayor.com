@@ -263,10 +263,11 @@ document.addEventListener('DOMContentLoaded', function () {
     loadPublished();
   });
 
-  /* Device PIN lock: asked on every open of this dashboard. A correct PIN
-     unlocks once and immediately generates a new PIN for the next open; the
-     new PIN is shown in the sidebar while unlocked. Only a salted hash is
-     stored on this device. This is not server authentication. */
+  /* Device PIN lock, mandatory: the lock screen always comes before the
+     dashboard shell. First open creates the PIN on the lock screen itself.
+     A correct PIN unlocks once and immediately generates a new PIN for the
+     next open; the new PIN is shown in the sidebar while unlocked. Only a
+     salted hash is stored on this device. This is not server authentication. */
   var PIN_KEY = 'bheerkot-dashboard-pin-v1';
   var appStarted = false;
   function pinStored() {
@@ -322,14 +323,16 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   function gate() {
     var stored = pinStored();
-    if (stored && stored.hash) {
-      document.getElementById('dash-lock').hidden = false;
-      document.getElementById('dash-shell').hidden = true;
-      var inp = document.getElementById('pin-input');
-      if (inp) { inp.value = ''; inp.focus(); }
-    } else {
-      openShell();
-    }
+    var creating = !(stored && stored.hash);
+    document.getElementById('dash-lock').hidden = false;
+    document.getElementById('dash-shell').hidden = true;
+    document.getElementById('pin-confirm-wrap').hidden = !creating;
+    document.getElementById('pin-label').textContent = creating ? 'Create PIN' : 'PIN';
+    document.getElementById('pin-unlock').textContent = creating ? 'Set PIN and open' : 'Unlock';
+    var inp = document.getElementById('pin-input');
+    if (inp) { inp.value = ''; inp.focus(); }
+    var cin = document.getElementById('pin-confirm');
+    if (cin) cin.value = '';
   }
   document.getElementById('pin-set').addEventListener('click', function () {
     var inp = document.getElementById('pin-new');
@@ -347,18 +350,28 @@ document.addEventListener('DOMContentLoaded', function () {
     showCurrentPin('');
     document.getElementById('pin-msg2').textContent = 'PIN removed.';
   });
-  document.getElementById('pin-forgot').addEventListener('click', function () {
-    try { localStorage.removeItem(PIN_KEY); } catch (e) { /* ignore */ }
-    showCurrentPin('');
-    gate();
-  });
   document.getElementById('pin-unlock').addEventListener('click', unlock);
   document.getElementById('pin-input').addEventListener('keydown', function (e) { if (e.key === 'Enter') unlock(); });
+  document.getElementById('pin-confirm').addEventListener('keydown', function (e) { if (e.key === 'Enter') unlock(); });
   function unlock() {
     var stored = pinStored();
     var msg = document.getElementById('pin-msg');
-    if (!stored || !stored.hash) { gate(); return; }
-    pinHash(document.getElementById('pin-input').value || '', stored.salt).then(function (hash) {
+    var pin = document.getElementById('pin-input').value || '';
+    if (!stored || !stored.hash) {
+      var again = document.getElementById('pin-confirm').value || '';
+      if (pin.length < 4) { msg.textContent = 'PIN too short.'; return; }
+      if (pin !== again) { msg.textContent = 'PINs do not match.'; return; }
+      storePin(pin).then(function () {
+        msg.textContent = '';
+        document.getElementById('pin-input').value = '';
+        document.getElementById('pin-confirm').value = '';
+        openShell();
+        showCurrentPin(pin);
+        document.getElementById('pin-msg2').textContent = 'PIN set. It changes after every unlock.';
+      });
+      return;
+    }
+    pinHash(pin, stored.salt).then(function (hash) {
       if (hash !== stored.hash) { msg.textContent = 'Wrong PIN.'; return; }
       var newPin = genPin();
       storePin(newPin).then(function () {

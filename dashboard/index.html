@@ -10,19 +10,22 @@
 <meta name="theme-color" content="#14202f"/>
 <title>Dashboard · Bheerkot Vision 2084</title>
 <link rel="stylesheet" href="../src/styles/main.css">
-<link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet" href="dashboard.css?v=2">
 </head>
 <body>
 
 <section id="dash-lock" hidden>
   <h1>Dashboard</h1>
   <div class="field">
-    <label for="pin-input">PIN</label>
+    <label for="pin-input" id="pin-label">PIN</label>
     <input type="password" id="pin-input" inputmode="numeric" autocomplete="off">
+  </div>
+  <div class="field" id="pin-confirm-wrap" hidden>
+    <label for="pin-confirm">PIN again</label>
+    <input type="password" id="pin-confirm" inputmode="numeric" autocomplete="off">
   </div>
   <button type="button" class="btn btn-solid" id="pin-unlock">Unlock</button>
   <p id="pin-msg" aria-live="polite"></p>
-  <button type="button" class="btn btn-plain" id="pin-forgot">Forgot PIN</button>
 </section>
 
 <div class="admin-shell" id="dash-shell" hidden>
@@ -96,6 +99,6 @@
   </main>
 </div>
 
-<script src="dashboard.js"></script>
+<script src="dashboard.js?v=2"></script>
 </body>
 </html>

@@ -8,7 +8,6 @@
 .pin-box .btn { min-height: 40px; }
 .pin-box p { color: #8fb4d9; font-size: 0.85rem; margin-top: 0.4rem; }
 #pin-current { color: #fff; font-weight: 700; font-size: 1rem; }
-#pin-forgot { margin-top: 0.6rem; }
 html { scroll-behavior: smooth; scroll-padding-top: 18px; }
 body { background: #eef2f7; }
 
