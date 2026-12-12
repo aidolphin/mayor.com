@@ -5,6 +5,7 @@
 
 var NE = {
   'Skip to content': 'सामग्रीमा जानुहोस्',
+  'Search this site': 'यो साइट खोज्नुहोस्',
   'Work near home': 'घर नजिकै काम',
   'Care close to home': 'नजिकै उपचार',
   'Every rupee published': 'हरेक रुपैयाँ सार्वजनिक',
@@ -567,6 +568,7 @@ var NE_LABELS = {
 };
 
 var NE_PLACEHOLDERS = {
+  'site-search-input': 'यो साइटमा खोज्नुहोस्',
   'wi-name': 'नाम, वा खाली छाड्नुहोस्',
   'wi-message': 'उदाहरण: वडा नं. ८ को तामुको ताल जाने बाटो हरेक वर्षायाममा बन्द हुन्छ। वडा नं. ३ को स्वास्थ्यचौकीमा दुई महिनादेखि ज्वरोको औषधि छैन।'
 };

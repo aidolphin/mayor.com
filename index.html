@@ -11,12 +11,14 @@
 <link rel="alternate" hreflang="ne" href="?lang=ne"/>
 <link rel="alternate" hreflang="en" href="?lang=en"/>
 <link rel="alternate" hreflang="x-default" href="?lang=ne"/>
+<link rel="canonical" href="https://aidolphin.github.io/mayor.com/"/>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://www.openstreetmap.org; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"/>
 <meta name="referrer" content="strict-origin-when-cross-origin"/>
 <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
 <meta name="theme-color" content="#0b5fa5"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Bheerkot Vision 2084"/>
+<meta property="og:url" content="https://aidolphin.github.io/mayor.com/"/>
 <meta property="og:title" content="Bheerkot Vision 2084, Sagar Thapa (Dolphin)"/>
 <meta property="og:description" content="A practical, ward-by-ward plan for Bheerkot Municipality: work, health, roads, water and fair services in every ward."/>
 <meta property="og:image" content="public/og-image.svg"/>
@@ -27,7 +29,7 @@
 <meta name="twitter:description" content="A practical, ward-by-ward plan for Bheerkot Municipality: work, health, roads, water and fair services in every ward."/>
 <meta name="twitter:image" content="public/og-image.svg"/>
 <link rel="stylesheet" href="src/styles/main.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐬</text></svg>">
+<link rel="icon" type="image/svg+xml" href="public/favicon.svg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","name":"Sagar Thapa (Dolphin)","jobTitle":"Mayoral candidate for Bheerkot Municipality, 2084 BS election","description":"AI engineer and founder of Quantum Leaf Automation, standing for mayor of Bheerkot Municipality, Syangja, in the 2084 BS election with a published ward-by-ward plan.","sameAs":["https://www.linkedin.com/in/dolphin-st-4514852aa/","https://github.com/aidolphin"],"knowsAbout":["Local government","Education","Employment","Agriculture","Public health","Tourism","Digital services"]},
@@ -107,6 +109,11 @@
         <li>Care close to home</li>
         <li>Every rupee published</li>
       </ul>
+      <div class="site-search">
+        <label for="site-search-input">Search this site</label>
+        <input type="search" id="site-search-input" placeholder="Try: roads, health, insurance…" autocomplete="off">
+        <ul id="site-search-results" hidden></ul>
+      </div>
       <div class="fact-row" aria-label="Bheerkot in brief">
         <span><strong>22,645</strong> residents (2021 census)</span>
         <span><strong>9</strong> wards</span>
@@ -768,5 +775,6 @@
 <script src="src/scripts/main.js"></script>
 <script src="src/scripts/i18n.js"></script>
 <script src="src/scripts/campaign.js"></script>
+<script src="src/scripts/search.js"></script>
 </body>
 </html>
