@@ -10,9 +10,12 @@ Swarek paragliding tourism ("Sky Bheerkot"), digital services, inclusion, enviro
 
 ```
 index.html                  Public single-page site
+dashboard/                  Separate local candidate dashboard (own area at /dashboard/, browser only)
 src/styles/main.css         Clean document-style CSS (no frameworks)
-src/scripts/main.js         Mobile nav + form note only
+src/scripts/main.js         Mobile nav + active section + form note only
 src/scripts/i18n.js         EN/नेपाली switcher and translations
+src/scripts/campaign.js     Renders visits, posts, social links, dashboard counts
+src/data/campaign.json      Campaign data: ward visits, posts, social links (edit via /dashboard/)
 src/data/candidate.json     Candidate, sourced facts, "not claimed" list
 src/config.json             Project notes / house rules
 docs/BHEERKOT-VISION-2084.md  Full vision documentation + sources + publish checklist
@@ -29,6 +32,15 @@ docs/BHEERKOT-VISION-2084.md  Full vision documentation + sources + publish chec
 - Nepali heading + one-line summary on the English view; the EN/नेपाली switcher (top bar) translates the
   whole page. Nepali is the default language; the choice is remembered. Nepali text uses plain, locally
   spoken words with checked grammar (byakaran), नगरप्रमुख for mayor, व्यावहारिक spelling.
+- Security: Content-Security-Policy and referrer meta on public pages, only https social links are rendered,
+  campaign data is inserted with textContent (never HTML), external links use noopener noreferrer.
+  Imported data is sanitized in the dashboard (string caps, date format, status whitelist, ward 1-9,
+  https-only URLs). `_headers`, `robots.txt` (dashboard excluded), and `.well-known/security.txt` are included;
+  hosts that support response headers will apply them automatically.
+- Campaign data: the separate dashboard at `/dashboard/` edits visits/posts/social links in this browser
+  only (localStorage). Export downloads `campaign.json`; replace `src/data/campaign.json` and publish.
+  Visit dates stay blank until fixed with local people. No backend upload exists yet, so the dashboard
+  never sends data anywhere.
 
 ## Run locally
 

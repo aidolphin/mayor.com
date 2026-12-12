@@ -12,6 +12,24 @@ source. Figures marked *target* are goals to be baselined in Year 1, they are no
 > banking rules, national insurance benefit design, aviation permits and federal forest/carbon rules are
 > **not** municipal powers, say so openly; it builds trust.
 
+## Mission and vision: उद्देश्य र दृष्टि
+
+**Vision (to 2089):** a young person in Bheerkot can build a life at home, a family can get care and documents
+without travelling far, and Swarek's hills earn first for local people.
+
+**Mission:** run the municipality as a checkable public promise: publish the money, measure every promise, and
+keep services reachable on foot, by phone or at the ward office, without needing a contact in Kathmandu.
+
+**Principles:**
+
+- Every ward counted: roads, water and schemes ranked in public, ward by ward, not by influence.
+- Money in the open: budgets, tenders and payments posted at ward office noticeboards and online.
+- Only legal promises: where the province or Kathmandu must pay, say so openly instead of claiming credit early.
+- Paper and person, always: every digital service keeps a ward-office option.
+
+**First 100 days:** open ward meetings in all nine wards; Year 1 baselines published; this plan argued with in
+public before major spending begins.
+
 ---
 
 ## 1. Education: शिक्षा

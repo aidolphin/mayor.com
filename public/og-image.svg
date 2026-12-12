@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b5fa5"/>
+      <stop offset="1" stop-color="#084a82"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0,500 Q300,380 600,480 T1200,470 V630 H0 Z" fill="#14733c" opacity="0.55"/>
+  <path d="M0,550 Q350,460 700,540 T1200,530 V630 H0 Z" fill="#0d5a2e" opacity="0.7"/>
+  <text x="80" y="120" font-family="Arial, sans-serif" font-size="34" fill="#bcd9f2" letter-spacing="4">BHEERKOT MUNICIPALITY · SYANGJA</text>
+  <text x="78" y="210" font-family="Arial, sans-serif" font-size="84" font-weight="bold" fill="#ffffff">Bheerkot Vision 2084</text>
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="42" fill="#e8f1f8">Sagar Thapa (Dolphin), Mayoral Candidate</text>
+  <text x="80" y="350" font-family="Arial, sans-serif" font-size="34" fill="#bcd9f2">Work · Health · Roads · Water · Fair services in every ward</text>
+  <text x="80" y="575" font-family="Arial, sans-serif" font-size="30" fill="#dcecfb">A practical, ward-by-ward plan</text>
+</svg>

@@ -4,6 +4,10 @@
 'use strict';
 
 var NE = {
+  'Skip to content': 'सामग्रीमा जानुहोस्',
+  'Work near home': 'घर नजिकै काम',
+  'Care close to home': 'नजिकै उपचार',
+  'Every rupee published': 'हरेक रुपैयाँ सार्वजनिक',
   /* nav and contents */
   'Bheerkot Vision 2084 Sagar Thapa (Dolphin)': 'भीरकोट भिजन २०८४ <span>सागर थापा (डल्फिन)</span>',
   'Candidate': 'उम्मेदवार',
@@ -31,6 +35,7 @@ var NE = {
   'First five years': 'पहिलो पाँच वर्ष',
   'Budget principle': 'बजेट सिद्धान्त',
   "Your ward's priority": 'तपाईंको वडाको प्राथमिकता',
+  'For every generation': 'हरेक पुस्ताका लागि',
 
   /* hero */
   'Bheerkot Municipality, Syangja · Election 2084': 'भीरकोट नगरपालिका, स्याङ्जा · निर्वाचन २०८४',
@@ -86,13 +91,32 @@ var NE = {
   'Issue paragliding or aviation permits, that is CAAN and the federal government': 'प्याराग्लाइडिङ वा हवाई अनुमति दिने, यो काम नेपाल नागरिक उड्डयन प्राधिकरण (CAAN) र संघीय सरकारको हो',
   'Promise income from forests or carbon, federal forest rules apply': 'जङ्गल वा कार्बनबाट आम्दानीको वाचा गर्ने, किनभने वनसम्बन्धी संघीय नियम लागू हुन्छन्',
   "Where a promise needs the province or Kathmandu, a highway, a bigger road, a national programme, this plan says so openly and treats the municipality's job as preparing the case, the design and the local share. That is how a small municipality gets big things done, and voters can check each promise against it.":
-    'जहाँ वाचा पूरा गर्न प्रदेश वा काठमाडौँ चाहिन्छ, जस्तै राजमार्ग, ठुलो सडक वा राष्ट्रिय कार्यक्रम, त्यहाँ यो योजनाले त्यसलाई खुला रूपमा भन्छ र नगरपालिकाको काम प्रस्ताव, डिजाइन र स्थानीय हिस्सा तयार गर्नु हो भनी तोक्छ। सानो नगरपालिकाले ठुला काम यसरी नै गर्छ, र मतदाताले हरेक वाचालाई यससँग तुलना गरेर जाँच्न सक्छन्।',
+    'जहाँ वाचा पूरा गर्न प्रदेश वा काठमाडौँ चाहिन्छ, जस्तै राजमार्ग, ठूलो सडक वा राष्ट्रिय कार्यक्रम, त्यहाँ यो योजनाले त्यसलाई खुला रूपमा भन्छ र नगरपालिकाको काम प्रस्ताव, डिजाइन र स्थानीय हिस्सा तयार गर्नु हो भनी तोक्छ। सानो नगरपालिकाले ठूला काम यसरी नै गर्छ, र मतदाताले हरेक वाचालाई यससँग तुलना गरेर जाँच्न सक्छन्।',
+
+  /* mission and vision */
+  'Mission and vision': 'हाम्रो उद्देश्य र दृष्टि',
+  'Vision': 'दृष्टि',
+  "By 2089, a young person in Bheerkot can build a life at home, a family can get care and documents without travelling far, and Swarek's hills earn first for local people.":
+    'सन् २०८९ सम्ममा भीरकोटका युवाले घरैबाट आफ्नो भविष्य बनाउन सकून्, परिवारले टाढा नगई उपचार र कागजातको काम पाओस्, र स्वरेकका डाँडाहरूको आम्दानी पहिले स्थानीय मान्छेकै हातमा परोस्।',
+  'Mission': 'उद्देश्य',
+  'To run the municipality as a checkable public promise: publish the money, measure every promise, and keep services reachable on foot, by phone or at the ward office, without needing a contact in Kathmandu.':
+    'नगरपालिकालाई जाँच्न सकिने सार्वजनिक वाचाका रूपमा चलाउने: पैसा सार्वजनिक गर्ने, हरेक वाचा नाप्ने, र काठमाडौँमा चिनजान नचाहिने गरी पैदल, फोन वा वडा कार्यालयबाटै सेवा पुग्ने बनाउने।',
+  'Every ward counted: roads, water and schemes ranked in public, ward by ward, not by influence.':
+    '<strong>हरेक वडा गन्नुहोस्:</strong> सडक, पानी र योजना सार्वजनिक रूपमा वडैपिच्छे क्रमबद्ध गरिनेछ, प्रभावका आधारमा होइन।',
+  'Money in the open: every budget, tender and payment posted where people already go, the ward office noticeboard.':
+    '<strong>पैसा खुला रूपमा:</strong> हरेक बजेट, ठेक्का र भुक्तानी मान्छे पहिले नै जाने ठाउँ, वडा कार्यालयको सूचना पाटीमा टाँसिनेछ।',
+  'Only legal promises: where the province or Kathmandu must pay, this plan says so openly instead of claiming the credit early.':
+    '<strong>कानुनले दिएका वाचा मात्र:</strong> खर्च प्रदेश वा काठमाडौँले बेहोर्नुपर्ने ठाउँमा यो योजनाले त्यो खुला रूपमा भन्छ, जस पाइन्छ भनेर अग्रिम दाबी गर्दैन।',
+  'Paper and person, always: every digital service keeps a ward-office option for people who cannot or do not want to use a phone.':
+    '<strong>कागज र मानिस, सधैँ:</strong> हरेक डिजिटल सेवासँगै फोन चलाउन नसक्ने वा नचाहने मान्छेका लागि वडा कार्यालयको विकल्प रहनेछ।',
+  'First 100 days: open ward meetings in all nine wards, Year 1 baselines published, and this plan argued with in public before major spending begins.':
+    'पहिलो १०० दिन: सबै नौ वटै वडामा खुला वडा बैठक, पहिलो वर्षका आधार तथ्याङ्क प्रकाशन, र ठूलो खर्च सुरु हुनुअघि यस योजनामाथि सार्वजनिक बहस गरिनेछ।',
 
   /* candidate */
   'Sagar Thapa (Dolphin)': 'सागर थापा (डल्फिन)',
   'Sagar Thapa is an AI engineer and the founder of Quantum Leaf Automation, a company that builds AI and automation systems. He is running for mayor of Bheerkot in the 2084 BS election, the next local election, due five years after 2079 BS. The exact election date will be announced by the Election Commission of Nepal; this page does not guess it.':
-    'सागर थापा कृत्रिम बुद्धिमत्ता इन्जिनियर हुनुहुन्छ र क्वान्टम लीफ अटोमेशनका संस्थापक हुनुहुन्छ, त्यो कम्पनीले कृत्रिम बुद्धिमत्ता र स्वचालन प्रणाली बनाउँछ। उहाँ भीरकोटको नगरप्रमुख पदमा सन् २०८४ को निर्वाचनमा उम्मेदवार हुनुहुन्छ। यो निर्वाचन २०७९ सालको पाँच वर्षपछि हुने छ। ठ्याक्कै मिति नेपाल निर्वाचन आयोगले घोषणा गर्नेछ, यो पृष्ठले मिति अनुमान गर्दैन।',
-  'His professional experience informs the digital parts of this plan, online services, simple complaint tracking, price information for farmers, a weather and safety information point for paragliding. But technology is only a tool here. Every digital service in this plan keeps a paper-and-person option at the ward office, because about 17% of residents were not literate in the 2021 census and many services are still reached on foot.':
+    'सागर थापा कृत्रिम बुद्धिमत्ता इन्जिनियर हुनुहुन्छ र क्वान्टम लीफ अटोमेशनका संस्थापक हुनुहुन्छ, त्यो कम्पनीले कृत्रिम बुद्धिमत्ता र स्वचालन प्रणाली बनाउँछ। उहाँ भीरकोटको नगरप्रमुख पदमा सन् २०८४ को निर्वाचनमा उम्मेदवार हुनुहुन्छ। यो निर्वाचन २०७९ सालको पाँच वर्षपछि हुनेछ। ठ्याक्कै मिति नेपाल निर्वाचन आयोगले घोषणा गर्नेछ, यो पृष्ठले मिति अनुमान गर्दैन।',
+  'His professional experience informs the digital parts of this plan: online services, simple complaint tracking, price information for farmers, and a weather and safety information point for paragliding. But technology is only a tool here. Every digital service in this plan keeps a paper-and-person option at the ward office, because about 17% of residents were not literate in the 2021 census and many services are still reached on foot.':
     'उहाँको व्यावसायिक अनुभवले यो योजनाका डिजिटल भागहरूलाई आकार दिन्छ: अनलाइन सेवा, सजिलो गुनासो ट्र्याकिङ, किसानका लागि बजार मूल्य जानकारी, र प्याराग्लाइडिङका लागि मौसम र सुरक्षा जानकारी केन्द्र। तर यहाँ प्रविधि उपकरण मात्र हो। यस योजनाका हरेक डिजिटल सेवासँगै वडा कार्यालयमा कागज र मानिसबाटै सेवा लिने विकल्प सधैँ रहनेछ, किनभने सन् २०२१ को जनगणनामा करिब १७ प्रतिशत बासिन्दा निरक्षर थिए र धेरै सेवा अझै पैदल गएर नै लिनुपर्छ।',
   "An open statement on conflicts of interest: Sagar Thapa's company will not receive municipal contracts by nomination. Any municipal IT, construction or supply work, his company's included, will go through open tender under the Public Procurement Act, judged on price and quality scores published in advance.":
     '<strong>स्वार्थ बाझिने विषयमा खुला भनाइ:</strong> सागर थापाको कम्पनीले मनोनयनबाट नगरपालिकाको ठेक्का पाउने छैन। उहाँको कम्पनीसहित कुनै पनि कम्पनीको सूचना प्रविधि, निर्माण वा आपूर्तिको काम सार्वजनिक खरिद ऐनअनुसार खुला ठेक्काबाटै हुनेछ, र मूल्य तथा गुणस्तरको अङ्क पहिले नै प्रकाशित गरिनेछ।',
@@ -115,18 +139,24 @@ var NE = {
   'Education': 'शिक्षा',
   'Goal: every child enrolled and learning, and every adult able to use a phone service, including the roughly 3,900 residents (17.1% of the 2021 population) who were not literate.':
     'लक्ष्य: हरेक बच्चा विद्यालयमा भर्ना भएर पढ्न पाओस्, र हरेक वयस्कले फोन सेवा चलाउन सकोस्, सन् २०२१ को जनसङ्ख्याको करिब १७.१ प्रतिशत अर्थात् करिब ३,९०० जना निरक्षर बासिन्दासहित।',
-  'Digital classrooms first where they can be used: start with the secondary schools reported to offer +2 programmes (five schools in CEHRD 2081 reporting, the municipality will publish the confirmed list with the education section in Year 1).':
-    '<strong>जहाँ प्रयोग गर्न सकिन्छ, त्यहाँ पहिले डिजिटल कक्षाहरू:</strong> +2 कार्यक्रम भएको भनेर रिपोर्ट गरिएका माध्यमिक विद्यालयहरूबाट सुरु गर्नुहोस् (CEHRD को २०८१ रिपोर्टमा पाँच विद्यालय, नगरपालिकाले पहिलो वर्षमा शिक्षा शाखासँग पुष्टि गरेको सूची प्रकाशित गर्नेछ)।',
+  'Digital classrooms first where they can be used: start with the secondary schools reported to offer +2 programmes (five schools in CEHRD 2081 reporting; the municipality will publish the confirmed list with the education section in Year 1).':
+    '<strong>जहाँ प्रयोग गर्न सकिन्छ, त्यहाँ पहिले डिजिटल कक्षाहरू:</strong> +2 कार्यक्रम भएको भनेर रिपोर्ट गरिएका माध्यमिक विद्यालयहरूबाट सुरु गर्नुहोस् (CEHRD को २०८१ रिपोर्टमा पाँच विद्यालय छन्। नगरपालिकाले पहिलो वर्षमा शिक्षा शाखासँग पुष्टि गरेको सूची प्रकाशित गर्नेछ)।',
   'One skills hub per ward, hosted at an existing school: tailoring, tourism and hospitality (including paragliding ground crew), mobile repair, farm bookkeeping and basic coding.':
     '<strong>हरेक वडामा एउटा सीप केन्द्र,</strong> विद्यमान विद्यालयमा राखिने: सिलाइ, पर्यटन र आतिथ्य (प्याराग्लाइडिङ ग्राउन्ड क्रूसहित), मोबाइल मर्मत, खेतीको हिसाबकिताब र आधारभूत कोडिङ।',
-  'Teacher support: a training fund and an annual school report published for every school, enrolment, attendance and facilities, so parents can see how their school is doing.':
-    '<strong>शिक्षक सहयोग:</strong> तालिम कोष, र हरेक विद्यालयको वार्षिक रिपोर्टमा भर्ना, उपस्थिति र सुविधा प्रकाशन, ताकि अभिभावकले आफ्नो विद्यालय कस्तो छ भनेर देख्न सकून्।',
+  'Teacher support: a training fund, and an annual report published for every school covering enrolment, attendance and facilities, so parents can see how their school is doing.':
+    '<strong>शिक्षक सहयोग:</strong> तालिम कोष, र हरेक विद्यालयको वार्षिक रिपोर्ट प्रकाशन, जसमा भर्ना, उपस्थिति र सुविधा देखाइनेछ, ताकि अभिभावकले आफ्नो विद्यालय कस्तो छ भनेर देख्न सकून्।',
   'Evening adult literacy and digital-literacy classes starting in three wards in Year 1, voice-first and practical: reading a price message, using a payment app with help, filling a ward form.':
-    '<strong>सन्ध्याकालीन वयस्क साक्षरता र डिजिटल साक्षरता कक्षाहरू</strong> पहिलो वर्षमा तीन वडाबाट सुरु, आवाजमैत्री र व्यावहारिक: मूल्यको सन्देश पढ्ने, सहयोग लिएर भुक्तानी एप चलाउने, वडाको फारम भर्ने।',
+    '<strong>सन्ध्याकालीन वयस्क साक्षरता र डिजिटल साक्षरता कक्षाहरू</strong> पहिलो वर्षमा तीन वडाबाट सुरु, आवाजबाट प्रयोग गर्न मिल्ने र व्यावहारिक: मूल्यको सन्देश पढ्ने, सहयोग लिएर भुक्तानी एप चलाउने, वडाको फारम भर्ने।',
   'Scholarships for girls and for children of migrant-worker households, with eligibility criteria and recipient lists published at ward offices.':
     '<strong>केटीहरू र वैदेशिक रोजगारीमा गएका अभिभावकका बच्चाहरूका लागि छात्रवृत्ति,</strong> योग्यताको मापदण्ड र छात्रवृत्ति पाउनेहरूको सूची वडा कार्यालयमा प्रकाशित गरिनेछ।',
-  'Measure: enrolment and adult learners counted annually by ward. Targets: every school-age child enrolled (baseline published Year 1); 1,000 adult learners reached by 2089. Lead & funding: municipality (buildings, training, scholarships); province and federal government for teacher salaries under national rules.':
-    '<strong>नाप्ने तरिका:</strong> भर्ना र वयस्क सिकारुहरूको सङ्ख्या हरेक वर्ष वडैपिच्छे गनिनेछ। <strong>लक्ष्य:</strong> विद्यालय उमेरका हरेक बच्चा भर्ना (पहिलो वर्षमा आधार प्रकाशित), सन् २०८९ सम्ममा १,००० वयस्क सिकारु पुर्‍याउने। <strong>नेतृत्व र खर्च:</strong> नगरपालिका (भवन, तालिम, छात्रवृत्ति), राष्ट्रिय नियमअनुसार शिक्षक तलबका लागि प्रदेश र संघीय सरकार।',
+  'Science, technology, business and culture in every school: support for a science corner, computer and coding club, enterprise club and local culture and language classes in every school, teacher training funded by the municipality, curriculum to remain with the province and federal government.':
+    '<strong>हरेक विद्यालयमा विज्ञान, प्रविधि, व्यवसाय र संस्कृति:</strong> हरेक विद्यालयमा विज्ञान कुनो, कम्प्युटर र कोडिङ क्लब, उद्यम क्लब र स्थानीय संस्कृति तथा भाषा कक्षालाई सहयोग गरिनेछ, शिक्षक तालिम नगरपालिकाले बेहोर्ने छ, पाठ्यक्रम प्रदेश र संघीय सरकारकै जिम्मेवारीमा रहनेछ।',
+  'School enterprise from Class 8: supervised practical learning inside school hours, garden produce, crafts and digital help services at the skills hub, products sold through collection points and online, earnings saved in a student education savings account with guardian consent. No child labour: no hazardous work, no missing classes, tasks matched to age under teacher supervision.':
+    '<strong>कक्षा ८ बाट विद्यालय उद्यम:</strong> विद्यालय समयभित्रै शिक्षकको निगरानीमा व्यावहारिक सिकाइ, सीप केन्द्रमा बारीको उत्पादन, हस्तकला र डिजिटल सहयोग सेवा, उत्पादन सङ्कलन केन्द्र र अनलाइनबाट बिक्री, आम्दानी अभिभावकको सहमतिमा विद्यार्थी शिक्षा बचत खातामा जम्मा। <strong>बाल श्रम होइन:</strong> जोखिमपूर्ण काम छैन, कक्षा छुटाउने काम छैन, उमेरअनुसारको काम शिक्षकको निगरानीमा मात्र।',
+  'Compete beyond Bheerkot: English, presentation and portfolio coaching at the skills hubs, help to enter national and international online olympiads and coding contests, and school and local products (honey, spices, crafts) sold online in Nepali and English.':
+    '<strong>भीरकोटभन्दा बाहिर पनि प्रतिस्पर्धा:</strong> सीप केन्द्रहरूमा अङ्ग्रेजी, प्रस्तुति र पोर्टफोलियो तालिम, राष्ट्रिय र अन्तर्राष्ट्रिय अनलाइन ओलम्पियाड र कोडिङ प्रतियोगितामा भाग लिन सहयोग, र विद्यालय तथा स्थानीय उत्पादन (मह, मसल, हस्तकला) नेपाली र अङ्ग्रेजीमा अनलाइन बिक्री।',
+  'Measure: enrolment and adult learners counted annually by ward. Targets: every school-age child enrolled (baseline published Year 1); 1,000 adult learners reached by 2089. Lead & funding: municipality (buildings, training, scholarships); province and federal government for teacher salaries under national rules. School clubs and Class 8 enterprise savings counted by school from Year 1.':
+    '<strong>नाप्ने तरिका:</strong> भर्ना र वयस्क शिक्षार्थीहरूको सङ्ख्या हरेक वर्ष वडैपिच्छे गनिनेछ। <strong>लक्ष्य:</strong> विद्यालय उमेरका हरेक बच्चा भर्ना (पहिलो वर्षमा आधार प्रकाशित), सन् २०८९ सम्ममा १,००० वयस्क शिक्षार्थी पुर्‍याउने। <strong>नेतृत्व र खर्च:</strong> नगरपालिका (भवन, तालिम, छात्रवृत्ति), राष्ट्रिय नियमअनुसार शिक्षक तलबका लागि प्रदेश र संघीय सरकार। विद्यालय क्लब र कक्षा ८ उद्यम बचत पहिलो वर्षदेखि विद्यालयैपिच्छे गनिनेछ।',
 
   /* sector 2 jobs */
   'Sector 2': 'क्षेत्र २',
@@ -151,7 +181,7 @@ var NE = {
   'Agriculture and livestock': 'कृषि र पशुपालन',
   'Goal: raise farm income mainly through better markets, water and animal health, with technology as a support, not the headline.':
     'लक्ष्य: प्रविधिलाई मुख्य होइन, सहयोगीका रूपमा राखेर, राम्रो बजार, पानी र पशु स्वास्थ्यमार्फत मुख्य रूपमा किसानको आम्दानी बढाउनुहोस्।',
-  'Collection points with digital weighing and printed receipts, proposed first in Wards 1, 4 and 8, final sites confirmed by a Year 1 feasibility study (road access, produce volume). Simple solar cold-room feasibility assessed before any promise of cold storage.':
+  'Collection points with digital weighing and printed receipts, proposed first in Wards 1, 4 and 8, final sites confirmed by a Year 1 feasibility study (road access, produce volume). A simple solar cold-room feasibility study will be assessed before any promise of cold storage.':
     '<strong>डिजिटल तराजु र छापिएको बिलसहित सङ्कलन केन्द्रहरू</strong>, पहिले वडा नं. १, ४ र ८ मा प्रस्तावित, अन्तिम ठाउँ पहिलो वर्षको सम्भाव्यता अध्ययनले तय गर्नेछ (सडक पहुँच, उत्पादनको मात्रा)। चिसो कोठाको वाचा गर्नुअघि सानो सोलार चिसो कोठाको सम्भाव्यता जाँचिनेछ।',
   'A public price board and SMS price alerts in Nepali for main crops (maize, ginger, cardamom, orange, honey and seasonal vegetables), using prices collected from recognised markets, farmers see the price before they sell.':
     '<strong>नेपालीमा सार्वजनिक मूल्य बोर्ड र एसएमएस मूल्य अलर्ट</strong> मुख्य बालीहरूका लागि (मकै, अदुवा, अलैँची, सुन्तला, मह र मौसमी तरकारी), मान्यता प्राप्त बजारबाट सङ्कलन गरिएको मूल्य प्रयोग गरेर, ताकि किसानले नबेच्दै मूल्य देख्न सकून्।',
@@ -184,8 +214,10 @@ var NE = {
     '<strong>सबै नौ वटा वडा कार्यालयमा फाइबर,</strong> वडा कार्यालयमा सोलारबाट चल्ने सहयोग कियोस्क, र बसपार्क, अस्पताल वा क्लिनिक क्षेत्र र विद्यालय केन्द्रमा सार्वजनिक वाइफाइ, ताकि डिजिटल सेवा एउटै व्यक्तिको फोनमा भर नपरोस्।',
   'Open tenders, published progress: contractor name, contract amount, completion date and payment stage for every road and building work, on the dashboard (Sector 7) and on paper at the ward office.':
     '<strong>खुला ठेक्का, प्रकाशित प्रगति:</strong> हरेक सडक र भवन कामको ठेकेदारको नाम, ठेक्का रकम, सम्पन्न मिति र भुक्तानी चरण, ड्यासबोर्डमा (क्षेत्र ७) र वडा कार्यालयमा कागजमा।',
+  'Housing with legal local materials: for households with no safe house, the municipality will prepare a transparent beneficiary list for the provincial Janata Awas programme and the federal Safe Citizen Housing grant, priority to the poorest, single women, seniors and persons with disabilities. Stone, sand and timber will be arranged locally through legal permits with royalties paid by the programme, community forests coordinated in advance, no free extraction from rivers or forests. Beneficiary labour contribution (shramadan) where programmes allow.':
+    '<strong>कानुनी स्थानीय सामग्रीसहित आवास:</strong> सुरक्षित घर नभएका परिवारका लागि नगरपालिकाले प्रदेशको जनता आवास कार्यक्रम र संघीय सुरक्षित नागरिक आवास अनुदानका लागि पारदर्शी लाभग्राही सूची तयार गर्नेछ, सबैभन्दा गरिब, एकल महिला, ज्येष्ठ नागरिक र अपाङ्गता भएका व्यक्तिहरूलाई पहिलो प्राथमिकता। ढुङ्गा, बालुवा र काठ कानुनी अनुमति लिएर स्थानीय रूपमा मिलाइनेछ, रोयल्टी कार्यक्रमले तिर्नेछ, सामुदायिक वनहरूसँग अग्रिम समन्वय गरिनेछ, नदी र वनबाट निःशुल्क उत्खनन गरिनेछैन। कार्यक्रमले अनुमति दिएको ठाउँमा लाभग्राहीको श्रमदान रहनेछ।',
   'Measure: kilometres built and maintained to standard, schemes repaired, days roads are closed in monsoon. Lead & funding: municipality for local roads and water; province/federal funds for larger roads, the municipality prepares designs and lobbies for the highways and bridges outside its control, and says so in each project note.':
-    '<strong>नाप्ने तरिका:</strong> मापदण्डअनुसार बनेका र मर्मत गरिएका किलोमिटर, मर्मत गरिएका योजना, वर्षामा सडक बन्द भएका दिन। <strong>नेतृत्व र खर्च:</strong> स्थानीय सडक र खानेपानीका लागि नगरपालिका, ठुला सडकका लागि प्रदेश र संघीय कोष। नगरपालिकाले डिजाइन तयार गरी आफ्नो नियन्त्रणबाहिरका राजमार्ग र पुलका लागि पहल गर्नेछ र हरेक परियोजना टिप्पणीमा त्यसलाई स्पष्ट भन्नेछ।',
+    '<strong>नाप्ने तरिका:</strong> मापदण्डअनुसार बनेका र मर्मत गरिएका किलोमिटर, मर्मत गरिएका योजना, वर्षामा सडक बन्द भएका दिन। <strong>नेतृत्व र खर्च:</strong> स्थानीय सडक र खानेपानीका लागि नगरपालिका, ठूला सडकका लागि प्रदेश र संघीय कोष। नगरपालिकाले डिजाइन तयार गरी आफ्नो नियन्त्रणबाहिरका राजमार्ग र पुलका लागि पहल गर्नेछ र हरेक परियोजना टिप्पणीमा त्यसलाई स्पष्ट भन्नेछ।',
 
   /* sector 5 health */
   'Sector 5': 'क्षेत्र ५',
@@ -198,11 +230,13 @@ var NE = {
     '<strong>अफलाइन पनि काम गर्ने सरल अभिलेख:</strong> सबै स्वास्थ्यचौकीमा बिरामी कार्ड, स्वास्थ्य शाखाले देख्न सक्ने औषधि स्टक, ताकि टाढाका चौकी स्टक सकिनुअघि नै पुनः भरियोस्, र स्याङ्जा अस्पतालहरूसँग फोनमा आधारित एम्बुलेन्स र रेफरल व्यवस्था। कागजी ब्याकअप रहनेछ।',
   'Telemedicine link and specialist camps: scheduled video consultations with the district hospital for follow-up cases, plus quarterly specialist camps, published dates, no queue-jumping.':
     '<strong>टेलिमेडिसिन लिङ्क र विशेषज्ञ शिविर:</strong> फलो-अपका लागि जिल्ला अस्पतालसँग निर्धारित भिडियो परामर्श, साथै त्रैमासिक विशेषज्ञ शिविर, मिति प्रकाशित, लाइनमा हामफाल्ने काम छैन।',
-  "Health-insurance enrolment and renewal help at ward level: ward enrolment assistants help households join and renew in the national Health Insurance Programme (run by the Health Insurance Board in all 753 local levels; in Gandaki Province about 43% of households were actively covered in FY 2080/81, Bheerkot's own current figure will be published in Year 1). Renewal reminders before expiry, because a lapsed policy helps no one.":
-    '<strong>वडा स्तरमा स्वास्थ्य बीमा भर्ना र नवीकरण सहयोग:</strong> वडा भर्ना सहयोगीहरूले परिवारहरूलाई राष्ट्रिय स्वास्थ्य बीमा कार्यक्रममा जोडिन र नवीकरण गर्न मद्दत गर्नेछन् (स्वास्थ्य बीमा बोर्डद्वारा सबै ७५३ स्थानीय तहमा सञ्चालित, गण्डकी प्रदेशमा आर्थिक वर्ष २०८०/८१ मा करिब ४३ प्रतिशत परिवार सक्रिय रूपमा आबद्ध थिए, भीरकोटको आफ्नै हालको तथ्याङ्क पहिलो वर्षमा प्रकाशित गरिनेछ)। म्याद सकिनुअघि नवीकरणको सम्झाइ गरिनेछ, किनभने म्याद सकिएको बीमा पोलिसीले कसैलाई मद्दत गर्दैन।',
+  'Bheerkot Hospital: Year 1 feasibility study and detailed project report for a basic hospital at Bayarghari. The present municipal office building will be assessed as one candidate site, only if citizen services can move without interruption and hospital standards can be met. If not, the existing health facility will be upgraded. Doctors, nurses, equipment and running costs must be planned with province and federal support; a building alone is not a hospital.':
+    '<strong>भीरकोट अस्पताल:</strong> बयरघारीमा आधारभूत अस्पतालका लागि पहिलो वर्षमा सम्भाव्यता अध्ययन र विस्तृत परियोजना रिपोर्ट तयार गरिनेछ। हालको नगरपालिका कार्यालय भवन पनि एउटा सम्भावित ठाउँका रूपमा मूल्याङ्कन गरिनेछ, तर नागरिक सेवा अवरोध बिना सार्न सकिएमा र अस्पतालको मापदण्ड पूरा गर्न सकिएमा मात्र। त्यसो नभएमा हालको स्वास्थ्य संस्थालाई स्तरोन्नति गरिनेछ। डाक्टर, नर्स, उपकरण र सञ्चालन खर्च प्रदेश र संघीय सहयोगसँगै योजना बनाइनुपर्छ, भवन मात्र अस्पताल होइन।',
+  "Health-insurance enrolment and renewal help at ward level: ward enrolment assistants help households join and renew in the national Health Insurance Programme (run by the Health Insurance Board in all 753 local levels; in Gandaki Province about 43% of households were actively covered in FY 2080/81, Bheerkot's own current figure will be published in Year 1). Renewal reminders will be sent before expiry, because a lapsed policy helps no one.":
+    '<strong>वडा स्तरमा स्वास्थ्य बीमा भर्ना र नवीकरण सहयोग:</strong> वडा भर्ना सहयोगीहरूले परिवारहरूलाई राष्ट्रिय स्वास्थ्य बीमा कार्यक्रममा जोडिन र नवीकरण गर्न मद्दत गर्नेछन् (स्वास्थ्य बीमा बोर्डद्वारा सबै ७५३ स्थानीय तहमा सञ्चालित, गण्डकी प्रदेशमा आर्थिक वर्ष २०८०/८१ मा करिब ४३ प्रतिशत परिवार सक्रिय रूपमा आबद्ध थिए, भीरकोटको आफ्नै हालको तथ्याङ्क पहिलो वर्षमा प्रकाशित गरिनेछ)। म्याद सकिनुअघि नवीकरणको सम्झाइ गरिनेछ, किनभने म्याद सकिएको बीमाले कसैलाई मद्दत गर्दैन।',
   'Premium support for the poorest households: proposed as a municipal budget line with published eligibility criteria. No number of households or rupees is promised here until the cost is calculated and the budget is approved.':
-    '<strong>गरिबभन्दा गरिब परिवारका लागि बीमा प्रिमियम सहयोग:</strong> प्रकाशित योग्यता मापदण्डसहित नगरपालिका बजेट लाइनका रूपमा प्रस्तावित। <strong>लागत हिसाब गरेर बजेट स्वीकृत नहुँदासम्म परिवारको सङ्ख्या वा रकमको वाचा यहाँ गरिने छैन।</strong>',
-  "Mental health, elderly care and disability support through ward teams with referral pathways, currently invisible services, made somebody's named job.":
+    '<strong>गरिबभन्दा गरिब परिवारका लागि बीमा प्रिमियम सहयोग:</strong> प्रकाशित योग्यता मापदण्डसहित नगरपालिका बजेट लाइनका रूपमा प्रस्तावित। <strong>लागत हिसाब गरेर बजेट स्वीकृत नहुँदासम्म परिवारको सङ्ख्या वा रकमको वाचा यहाँ गरिनेछैन।</strong>',
+  "Mental health, elderly care and disability support through ward teams with referral pathways. These services are currently invisible; each will become somebody's named job.":
     '<strong>मानसिक स्वास्थ्य, वृद्धवृद्धा हेरचाह र अपाङ्गता सहयोग</strong> रेफरल बाटोसहित वडा टोलीमार्फत, हाल अदृश्य सेवाहरूलाई कसैको नामित जिम्मेवारी बनाइनेछ।',
   'Clean water and waste: routine water testing for public schemes, toilet coverage support, and waste-collection routes in Bayarghari and tourism areas (Sector 9).':
     '<strong>स्वच्छ पानी र फोहोर:</strong> सार्वजनिक योजनाका लागि नियमित पानी परीक्षण, शौचालय कभरेज सहयोग, र बयरघारी तथा पर्यटन क्षेत्रमा फोहोर सङ्कलन मार्गहरू (क्षेत्र ९)।',
@@ -214,7 +248,7 @@ var NE = {
   'Tourism and paragliding': 'पर्यटन र प्याराग्लाइडिङ',
   'Swarek Maidan, Ward 5': 'स्वरेक मैदान, वडा नं. ५',
   'Swarek Maidan in Ward 5 is an established paragliding site. The Babu Adventures International Paragliding School is headquartered in Bheerkot-5; foreign trainees come to the school, and a paragliding world cup was reported held at the Swarek ground in 2018. Nearby sites are developing, a commercial flight permit at Mansangkot (Waling) and a test flight at Sataun Kot (Putalibazar) have been reported, so Bheerkot should defend its lead with safety, quality and local jobs, not with bigger promises.':
-    'वडा नं. ५ को स्वरेक मैदान स्थापित प्याराग्लाइडिङ स्थल हो। बाबु एडभेन्चर्स अन्तर्राष्ट्रिय प्याराग्लाइडिङ विद्यालयको प्रधान कार्यालय भीरकोट-५ मा छ, विदेशी प्रशिक्षार्थीहरू विद्यालयमा आउँछन्, र सन् २०१८ मा स्वरेक मैदानमा प्याराग्लाइडिङ विश्वकप भएको खबर छ। नजिकैका स्थलहरू विकास हुँदैछन्, मानसाङ्कोट (वालिङ) मा व्यावसायिक उडान अनुमति र सतौँकोट (पुत्तलीबजार) मा परीक्षण उडान भएको खबर छ, त्यसैले भीरकोटले ठुला वाचाले होइन, सुरक्षा, गुणस्तर र स्थानीय रोजगारीले आफ्नो अग्रता जोगाउनुपर्छ।',
+    'वडा नं. ५ को स्वरेक मैदान स्थापित प्याराग्लाइडिङ स्थल हो। बाबु एडभेन्चर्स अन्तर्राष्ट्रिय प्याराग्लाइडिङ विद्यालयको प्रधान कार्यालय भीरकोट-५ मा छ, विदेशी प्रशिक्षार्थीहरू विद्यालयमा आउँछन्, र सन् २०१८ मा स्वरेक मैदानमा प्याराग्लाइडिङ विश्वकप भएको खबर छ। नजिकैका स्थलहरू विकास हुँदैछन्, मानसाङ्कोट (वालिङ) मा व्यावसायिक उडान अनुमति र सतौँकोट (पुत्तलीबजार) मा परीक्षण उडान भएको खबर छ, त्यसैले भीरकोटले ठूला वाचाले होइन, सुरक्षा, गुणस्तर र स्थानीय रोजगारीले आफ्नो पहिलो स्थान जोगाउनुपर्छ।',
   '1,630 m': '१,६३० मिटर',
   'Take-off, Sirkot (operator-published figure)': 'उडान स्थल, सिरकोट (सञ्चालकले प्रकाशित गरेको तथ्याङ्क)',
   '732 m': '७३२ मिटर',
@@ -228,15 +262,15 @@ var NE = {
   'Safety and facilities: work with the school and operators on maintained take-off and landing areas, clear operating rules, a rescue/first-aid point on flying days, and a daily weather-and-wind information board (for pilots and visitors) using recognised forecasts, coordinated with CAAN requirements, which the municipality does not replace.':
     '<strong>सुरक्षा र सुविधा:</strong> विद्यालय र सञ्चालकहरूसँग मिलेर उडान र अवतरण क्षेत्र मर्मत, स्पष्ट सञ्चालन नियम, उडान दिनमा उद्धार र प्राथमिक उपचार केन्द्र, र मान्यता प्राप्त पूर्वानुमान प्रयोग गरेर दैनिक मौसम र हावा जानकारी बोर्ड राख्ने (पाइलट र आगन्तुकहरूका लागि), CAAN का आवश्यकतासँग समन्वय गरेर, जसलाई नगरपालिकाले प्रतिस्थापन गर्दैन।',
   'Local jobs in the sky economy: a training pathway with the school and operators for local pilots-in-training, guides, ground crew, drivers and cooks, so paragliding income sticks in Ward 5 instead of passing through.':
-    '<strong>आकाश अर्थतन्त्रमा स्थानीय रोजगारी:</strong> विद्यालय र सञ्चालकहरूसँग मिलेर स्थानीय पाइलट-प्रशिक्षार्थी, गाइड, ग्राउन्ड क्रू, चालक र भान्सेका लागि तालिम बाटो, ताकि प्याराग्लाइडिङको आम्दानी वडा नं. ५ मै रहोस्, बाहिर नबगोस्।',
+    '<strong>आकाश अर्थतन्त्रमा स्थानीय रोजगारी:</strong> विद्यालय र सञ्चालकहरूसँग मिलेर स्थानीय पाइलट-प्रशिक्षार्थी, गाइड, ग्राउन्ड क्रू, चालक र भान्सेका लागि तालिमको बाटो बनाइनेछ, ताकि प्याराग्लाइडिङको आम्दानी वडा नं. ५ मै रहोस्, बाहिर नबगोस्।',
   'Homestay network around Swarek (Ward 5) and Tamuko (Ward 8), with a simple standard: registration with the ward office, clean water and toilet, safe food handling, displayed prices, and a short hosting/safety training. A shared booking page and a phone/board option at the site so booking works without internet, plus QR codes at Swarek, Tamuko and the tourist desk linking to the same page.':
     '<strong>स्वरेक (वडा नं. ५) र तामुको (वडा नं. ८) वरिपरि होमस्टे सञ्जाल,</strong> सरल मापदण्डसहित: वडा कार्यालयमा दर्ता, सफा पानी र चर्पी, सुरक्षित खाना व्यवस्थापन, प्रदर्शित मूल्य, र छोटो आतिथ्य तथा सुरक्षा तालिम। इन्टरनेटबिना पनि बुकिङ होस् भनेर साझा बुकिङ पृष्ठ <strong>र स्थलमा फोन र बोर्ड विकल्पसहित</strong>, साथै स्वरेक, तामुको र पर्यटन डेस्कमा एउटै पृष्ठमा जोडिने QR कोडहरू।',
   'Pricing guide, not fixed prices: a suggested price band published by the homestay group with the municipality (room, meals, guide) so visitors are not overcharged and hosts are not undercut.':
     '<strong>निश्चित मूल्य होइन, मूल्य मार्गदर्शन:</strong> आगन्तुकलाई बढी मूल्य नलागोस् र आयोजकलाई घाटा नपरोस् भनेर होमस्टे समूहले नगरपालिकासँग मिलेर प्रकाशित गर्ने सुझावित मूल्य दायरा (कोठा, खाना, गाइड)।',
   'A three-day circuit: Swarek paragliding (Ward 5) → Tamuko Lake (Ward 8, 1,735 m) → Narayangiri Temple (Ward 9, 1,735 m) and the historic fort area, one itinerary sold through Pokhara operators and the provincial tourism circuit, with local food, craft and honey/spice stalls at stops. Syangja\'s established homestay areas (e.g. Sirubari, Ayarpani) show the model can draw a steady flow; Bheerkot\'s version starts from what already exists here.':
-    '<strong>तीन दिने सर्किट:</strong> स्वरेक प्याराग्लाइडिङ (वडा नं. ५) → तामुको ताल (वडा नं. ८, १,७३५ मिटर) → नारायणगिरी मन्दिर (वडा नं. ९, १,७३५ मिटर) र ऐतिहासिक किल्ला क्षेत्र, पोखराका सञ्चालक र प्रदेश पर्यटन सर्किटमार्फत एउटै यात्रा कार्यक्रम बिक्री, रोकहरूमा स्थानीय खाना, हस्तकला र मह तथा मसला पसलसहित। स्याङ्जाका स्थापित होमस्टे क्षेत्रहरू (जस्तै सिरुबारी, आयरपानी) ले यो मोडेलले नियमित आगन्तुक तान्न सक्छ भनेर देखाउँछन्, भीरकोटको संस्करण यहाँ भएकै कुराबाट सुरु हुन्छ।',
+    '<strong>तीन दिने सर्किट:</strong> स्वरेक प्याराग्लाइडिङ (वडा नं. ५) → तामुको ताल (वडा नं. ८, १,७३५ मिटर) → नारायणगिरी मन्दिर (वडा नं. ९, १,७३५ मिटर) र ऐतिहासिक किल्ला क्षेत्र, पोखराका सञ्चालक र प्रदेश पर्यटन सर्किटमार्फत एउटै यात्रा कार्यक्रम बिक्री, ठाउँहरूमा स्थानीय खाना, हस्तकला र मह तथा मसला पसलसहित। स्याङ्जाका स्थापित होमस्टे क्षेत्रहरू (जस्तै सिरुबारी, आयरपानी) ले यो मोडेलले नियमित आगन्तुक तान्न सक्छ भनेर देखाउँछन्, भीरकोटको संस्करण यहाँ भएकै कुराबाट सुरु हुन्छ।',
   'Small linked businesses: paragliding-view cafes, guesthouses and craft sellers near Swarek, fast registration help, waste and water standards, no large hotel/resort project this term.':
-    '<strong>जोडिएका साना व्यवसाय:</strong> स्वरेक नजिकै प्याराग्लाइडिङ हेर्ने क्याफे, गेस्टहाउस र हस्तकला विक्रेता, छिटो दर्ता सहयोग, फोहोर र पानी मापदण्ड, यस अवधिमा ठुलो होटल वा रिसोर्ट परियोजना छैन।',
+    '<strong>जोडिएका साना व्यवसाय:</strong> स्वरेक नजिकै प्याराग्लाइडिङ हेर्ने क्याफे, गेस्टहाउस र हस्तकला विक्रेता, छिटो दर्ता सहयोग, फोहोर र पानी मापदण्ड, यस अवधिमा ठूलो होटल वा रिसोर्ट परियोजना छैन।',
   'Measure: days trainees and visitors stay, homestays registered and meeting the standard, local people in paid sky-economy roles. Targets: first 10 homestays registered to the standard in Year 1 (around Swarek and Tamuko); aim 50 by 2089 if demand and quality hold, counted by registration, not announced in advance as fact. Lead & funding: municipality (facilities, standards, desk) with operators and the provincial tourism board; private investment for cafes and guesthouses.':
     '<strong>नाप्ने तरिका:</strong> प्रशिक्षार्थी र आगन्तुक बसेका दिन, मापदण्ड पूरा गरेका दर्ता होमस्टे, भुक्तानी पाउने आकाश अर्थतन्त्रका काममा स्थानीय व्यक्ति। <strong>लक्ष्य:</strong> पहिलो वर्षमा मापदण्डमा दर्ता पहिले १० होमस्टे (स्वरेक र तामुको वरिपरि), माग र गुणस्तर रहेमा सन् २०८९ सम्ममा ५० पुर्‍याउने उद्देश्य, अग्रिम घोषणा गरेर होइन, दर्ताले गनेर। <strong>नेतृत्व र खर्च:</strong> नगरपालिका (सुविधा, मापदण्ड, डेस्क) सञ्चालक र प्रदेश पर्यटन बोर्डसँग, क्याफे र गेस्टहाउसका लागि निजी लगानी।',
 
@@ -248,15 +282,15 @@ var NE = {
   'One citizen entry point for the services people use most: certificates and recommendations, local tax/revenue payment (including QR payment at ward offices), complaint registration, and business registration. Procured by open tender (see the candidate\'s statement above).':
     '<strong>सबैभन्दा धेरै प्रयोग हुने सेवाका लागि एउटै नागरिक प्रवेशद्वार:</strong> प्रमाणपत्र र सिफारिस, स्थानीय कर र राजस्व भुक्तानी (वडा कार्यालयमा QR भुक्तानीसहित), गुनासो दर्ता, र व्यवसाय दर्ता। खुला ठेक्काबाट खरिद गरिनेछ (माथिको उम्मेदवारको भनाइ हेर्नुहोस्)।',
   'Complaint tracking with a receipt number and a published target: acknowledge within 2 working days; routine matters resolved within 7 working days. A human at the ward office remains responsible, software does not answer complaints, people do.':
-    '<strong>दर्ता नम्बरसहित गुनासो ट्र्याकिङ</strong> र प्रकाशित लक्ष्य: २ कार्यदिनभित्र प्राप्ति पुष्टि, सामान्य काम ७ कार्यदिनभित्र समाधान। वडा कार्यालयको मानिस जिम्मेवार रहनेछ, सफ्टवेयरले गुनासोको जवाफ दिँदैन, मानिसले दिन्छ।',
+    '<strong>दर्ता नम्बरसहित गुनासो ट्र्याकिङ</strong> र प्रकाशित लक्ष्य: २ कार्यदिनभित्र जवाफ दिने, सामान्य काम ७ कार्यदिनभित्र समाधान। वडा कार्यालयको मानिस जिम्मेवार रहनेछ, सफ्टवेयरले गुनासोको जवाफ दिँदैन, मानिसले दिन्छ।',
   'Public budget and project dashboard: every project with contractor, contract value, physical progress and payments, online and printed quarterly at ward offices. Procurement notices already published by the municipality will be made easier to find and follow.':
     '<strong>सार्वजनिक बजेट र परियोजना ड्यासबोर्ड:</strong> ठेकेदार, ठेक्का मूल्य, भौतिक प्रगति र भुक्तानीसहित हरेक परियोजना, अनलाइनमा र त्रैमासिक रूपमा वडा कार्यालयमा छापेर। नगरपालिकाले पहिले नै प्रकाशित गर्ने खरिद सूचनाहरू खोज्न र पछ्याउन सजिलो बनाइनेछ।',
   'Voice-first Nepali interface for the citizen service, tested with non-literate users in Year 1, if a grandmother in Ward 9 cannot use it, it is not finished.':
-    '<strong>नागरिक सेवाका लागि आवाजमैत्री नेपाली इन्टरफेस,</strong> पहिलो वर्षमा निरक्षर प्रयोगकर्ताहरूसँग परीक्षण गरिनेछ। यदि वडा नं. ९ की हजुरआमाले यसलाई प्रयोग गर्न सक्नुहुन्न भने, यो सकिएको होइन।',
+    '<strong>नागरिक सेवाका लागि आवाजबाट प्रयोग गर्न मिल्ने नेपाली इन्टरफेस,</strong> पहिलो वर्षमा निरक्षर प्रयोगकर्ताहरूसँग परीक्षण गरिनेछ। यदि वडा नं. ९ की हजुरआमाले यसलाई प्रयोग गर्न सक्नुहुन्न भने, यो सकिएको होइन।',
   'Data care: collect only what a service needs, keep the unemployed registry and health records under named responsibility, and never sell citizen data.':
     '<strong>डाटा हेरचाह:</strong> सेवाका लागि चाहिने मात्र सङ्कलन गर्ने, बेरोजगार अभिलेख र स्वास्थ्य अभिलेख नामित जिम्मेवारीमा राख्ने, र नागरिकको डाटा कहिल्यै नबेच्ने।',
   'Measure: services available online, average days to issue certificates, complaints answered on target, dashboard updated each quarter. Lead & funding: municipality, competitively tendered; province/federal digital-governance support where available. No system is called “working” until citizens in all nine wards have used it.':
-    '<strong>नाप्ने तरिका:</strong> अनलाइन उपलब्ध सेवा, प्रमाणपत्र जारी गर्न लागेको औसत दिन, लक्ष्यअनुसार जवाफ दिइएका गुनासो, हरेक त्रैमासिकमा अपडेट हुने ड्यासबोर्ड। <strong>नेतृत्व र खर्च:</strong> नगरपालिका, प्रतिस्पर्धात्मक ठेक्काबाट, उपलब्ध भएमा प्रदेश र संघीय डिजिटल शासन सहयोग। सबै नौ वटै वडाका नागरिकले प्रयोग नगरेसम्म कुनै प्रणालीलाई “काम गर्छ” भनेर भनिने छैन।',
+    '<strong>नाप्ने तरिका:</strong> अनलाइन उपलब्ध सेवा, प्रमाणपत्र जारी गर्न लागेको औसत दिन, लक्ष्यअनुसार जवाफ दिइएका गुनासो, हरेक त्रैमासिकमा अपडेट हुने ड्यासबोर्ड। <strong>नेतृत्व र खर्च:</strong> नगरपालिका, प्रतिस्पर्धात्मक ठेक्काबाट, उपलब्ध भएमा प्रदेश र संघीय डिजिटल शासन सहयोग। सबै नौ वटै वडाका नागरिकले प्रयोग नगरेसम्म कुनै प्रणालीलाई “काम गर्छ” भनेर भनिनेछैन।',
 
   /* sector 8 inclusion */
   'Sector 8': 'क्षेत्र ८',
@@ -266,13 +300,13 @@ var NE = {
   "Female-headed households first in input support, housing/repair help, enterprise grants and insurance-premium support, with the priority written into each programme's criteria, not left to discretion.":
     '<strong>महिला प्रमुख परिवारलाई पहिले</strong> उत्पादन सामग्री सहयोग, आवास तथा मर्मत सहयोग, उद्यम अनुदान र बीमा प्रिमियम सहयोगमा, प्राथमिकता विवेकमा छाडिएर होइन, हरेक कार्यक्रमको मापदण्डमा लेखेर।',
   "Women's enterprise fund (Sector 2): cooperative registration help, bookkeeping training, and market space at collection points and tourism stops.":
-    '<strong>महिला उद्यम कोष</strong> (क्षेत्र २): सहकारी दर्तामा सहयोग, हिसाबकिताब तालिम, र सङ्कलन केन्द्र तथा पर्यटन रोकहरूमा बजार ठाउँ।',
+    '<strong>महिला उद्यम कोष</strong> (क्षेत्र २): सहकारी दर्तामा सहयोग, हिसाबकिताब तालिम, र सङ्कलन केन्द्र तथा पर्यटन क्षेत्रमा बजारको ठाउँ।',
   'Culture and language: support for Gurung, Magar and other community festivals, crafts and language classes through ward cultural groups, also the cultural core of homestay tourism (Sector 6).':
     '<strong>संस्कृति र भाषा:</strong> वडा सांस्कृतिक समूहहरूमार्फत गुरुङ, मगर र अन्य समुदायका चाडपर्व, हस्तकला र भाषा कक्षाहरूमा सहयोग, यो होमस्टे पर्यटनको सांस्कृतिक मूल पनि हो (क्षेत्र ६)।',
   'Disability inclusion: accessible counters at ward offices and health posts (ramp, seating, priority queue), home visits for certificates where needed, and disability allowance facilitation.':
     '<strong>अपाङ्गता समावेश:</strong> वडा कार्यालय र स्वास्थ्यचौकीमा पहुँचयोग्य काउन्टर (र्‍याम्प, बस्ने ठाउँ, प्राथमिकता लाइन), आवश्यक परेमा प्रमाणपत्रका लागि घर भ्रमण, र अपाङ्गता भत्ता प्रक्रियामा सहयोग।',
   'Youth: ward sports and club support, and small startup grants with published criteria and mentoring, tied to the skills hubs (Sector 1) and remote-work training (Sector 2), not given as election gifts.':
-    '<strong>युवा:</strong> वडा खेलकुद र क्लब सहयोग, र प्रकाशित मापदण्ड तथा सल्लाहकारसहित साना स्टार्टअप अनुदान, सीप केन्द्रहरू (क्षेत्र १) र रिमोट-वर्क तालिम (क्षेत्र २) सँग जोडिएका, निर्वाचन उपहारका रूपमा दिइने होइन।',
+    '<strong>युवा:</strong> वडा खेलकुद र क्लब सहयोग, र प्रकाशित मापदण्ड र सल्लाहकारसहितका साना स्टार्टअप अनुदान, सीप केन्द्रहरू (क्षेत्र १) र रिमोट-वर्क तालिम (क्षेत्र २) सँग जोडिएका, निर्वाचन उपहारका रूपमा दिइने होइन।',
   'Measure: share of programme beneficiaries who are women-headed households, youth completions and businesses started, accessibility works completed. Lead & funding: municipality with community groups; province for culture/sport grants.':
     '<strong>नाप्ने तरिका:</strong> कार्यक्रम लाभग्राहीमा महिला प्रमुख परिवारको हिस्सा, युवा पूरा गर्नेहरू र सुरु गरिएका व्यवसाय, सम्पन्न पहुँचयोग्यता कामहरू। <strong>नेतृत्व र खर्च:</strong> समुदाय समूहहरूसँग नगरपालिका, संस्कृति र खेलकुद अनुदानका लागि प्रदेश।',
 
@@ -284,13 +318,43 @@ var NE = {
   'Aandhikhola flood early-warning as a pilot: one or two river-level sensors with the provincial/district disaster system and the national hydrology service, tested for a monsoon season and judged on whether warnings actually reach riverside households before any expansion. A pilot is promised; a finished system is not.':
     '<strong>आँधीखोला बाढी पूर्वसूचना परीक्षणका रूपमा:</strong> प्रदेश र जिल्ला विपद् प्रणाली तथा राष्ट्रिय जलविज्ञान सेवासँग एउटा वा दुई नदी तह सेन्सर, एउटा वर्षायाम भरि परीक्षण गरेर विस्तार गर्नुअघि चेतावनी साँच्चै नदी किनारका परिवारसम्म समयमै पुग्छ कि पुग्दैन भनेर मूल्याङ्कन गरिनेछ। परीक्षणको वाचा गरिन्छ, सकिएको प्रणालीको होइन।',
   'Landslide-risk mapping for settlements and roads (with the district/province), emergency fund sized in the approved budget, and a rehearsed drill in each ward every year.':
-    '<strong>बस्ती र सडकका लागि पहिरो जोखिम नक्शा</strong> (जिल्ला र प्रदेशसँग), स्वीकृत बजेटमा तोकिएको आपत्कालीन कोष, र हरेक वर्ष हरेक वडामा अभ्यास गरिएको ड्रिल।',
+    '<strong>बस्ती र सडकका लागि पहिरो जोखिम नक्सा</strong> (जिल्ला र प्रदेशसँग), स्वीकृत बजेटमा तोकिएको आपत्कालीन कोष, र हरेक वर्ष हरेक वडामा अभ्यास गरिएको ड्रिल।',
   'Forests with landowners: support community and private forestry work (planting, fire lines, benefit-sharing clarity). Any carbon-finance possibility will be explored only with landowners and under federal forest and carbon rules, no carbon income is promised, and no notification or rate is quoted here because none could be verified for this page.':
-    '<strong>जग्गा मालिकहरूसँग जङ्गल:</strong> सामुदायिक र निजी वन काममा सहयोग (रोपाइँ, अग्नि रेखा, लाभ बाँडफाँटको स्पष्टता)। कार्बन वित्तको सम्भावना जग्गा मालिकहरूसँग र संघीय वन तथा कार्बन नियमअन्तर्गत मात्र खोजिनेछ, <strong>कार्बन आम्दानीको वाचा गरिने छैन</strong>, र यस पृष्ठमा कुनै सूचना वा दर उद्धृत गरिएको छैन किनभने यस पृष्ठका लागि कुनै पनि प्रमाणित हुन सकेन।',
+    '<strong>जग्गा मालिकहरूसँग जङ्गल:</strong> सामुदायिक र निजी वन काममा सहयोग (रोपाइँ, आगो फैलिन नदिने रेखा, लाभ बाँडफाँटको स्पष्टता)। कार्बन वित्तको सम्भावना जग्गा मालिकहरूसँग र संघीय वन तथा कार्बन नियमअन्तर्गत मात्र खोजिनेछ, <strong>कार्बन आम्दानीको वाचा गरिनेछैन</strong>, र यस पृष्ठमा कुनै सूचना वा दर उद्धृत गरिएको छैन किनभने यस पृष्ठका लागि कुनै पनि प्रमाणित हुन सकेन।',
   'Waste segregation and clean sites: segregation at source in Bayarghari, collection routes, and clean-up/maintenance at Swarek, Tamuko and temple areas with homestay fees contributing locally.':
     '<strong>फोहोर छुट्याउने र सफा स्थलहरू:</strong> बयरघारीमा मुहानमै छुट्याउने, सङ्कलन मार्गहरू, र होमस्टे शुल्कले स्थानीय रूपमा योगदान गर्दै स्वरेक, तामुको र मन्दिर क्षेत्रहरूमा सरसफाइ तथा मर्मत।',
   'Measure: warning lead times in pilot areas, drills held, waste collected and segregated, trees survived (not just planted). Lead & funding: municipality with district/province disaster and forest offices; national hydrology/meteorology services for technical standards.':
-    '<strong>नाप्ने तरिका:</strong> परीक्षण क्षेत्रहरूमा चेतावनी अग्रता समय, भएका ड्रिल, सङ्कलन र छुट्याइएको फोहोर, बाँचेका रुख (रोपिएका मात्र होइन)। <strong>नेतृत्व र खर्च:</strong> जिल्ला र प्रदेश विपद् तथा वन कार्यालयहरूसँग नगरपालिका, प्राविधिक मापदण्डका लागि राष्ट्रिय जलविज्ञान र मौसम सेवा।',
+    '<strong>नाप्ने तरिका:</strong> परीक्षण क्षेत्रहरूमा चेतावनी कति अगाडि पुग्छ भन्ने समय, भएका ड्रिल, सङ्कलन र छुट्याइएको फोहोर, बाँचेका रुख (रोपिएका मात्र होइन)। <strong>नेतृत्व र खर्च:</strong> जिल्ला र प्रदेश विपद् तथा वन कार्यालयहरूसँग नगरपालिका, प्राविधिक मापदण्डका लागि राष्ट्रिय जलविज्ञान र मौसम सेवा।',
+
+  /* generations */
+  'All ages': 'सबै उमेरका लागि',
+  'Services differ by age, so this plan names them by life stage. A family usually uses several rows at once: children in school, parents at work, grandparents needing care at home.':
+    'उमेरअनुसार सेवा फरक हुन्छ, त्यसैले यो योजनाले सेवाहरूलाई जीवन चरणअनुसार नाम दिएको छ। एउटै परिवारले सामान्यतया यीमध्ये धेरै सेवा एकैपटक प्रयोग गर्छ: बच्चा विद्यालयमा, आमाबुवा काममा, हजुरबुवा हजुरआमा घरमै हेरचाह चाहिने अवस्थामा।',
+  'Life stage': 'जीवन चरण',
+  'Main services': 'मुख्य सेवा',
+  'First step': 'पहिलो कदम',
+  'Students and the future generation': '<strong>विद्यार्थी र भावी पुस्ता</strong>',
+  'Science, technology, business and culture clubs in every school, supervised school enterprise from Class 8, safe digital skills, sports and savings for further study':
+    'हरेक विद्यालयमा विज्ञान, प्रविधि, व्यवसाय र संस्कृति क्लब, कक्षा ८ बाट निगरानी गरिएको विद्यालय उद्यम, सुरक्षित डिजिटल सीप, खेलकुद र थप अध्ययनका लागि बचत',
+  'Clubs and enterprise groups start in Year 1 with the education section':
+    'पहिलो वर्षमा शिक्षा शाखासँग मिलेर क्लब र उद्यम समूह सुरु गरिनेछ',
+  'Gen Z and other young people': '<strong>जेन जी र अन्य युवा</strong>',
+  'Skills training tied to real interviews, remote-work hub jobs, startup support with published criteria, safe foreign-employment information, mental-health support and sports leagues':
+    'वास्तविक अन्तर्वार्तासँग जोडिएको सीप तालिम, रिमोट-वर्क हबका काम, प्रकाशित मापदण्डसहित स्टार्टअप सहयोग, सुरक्षित वैदेशिक रोजगारी जानकारी, मानसिक स्वास्थ्य सहयोग र खेलकुद लिग',
+  'Ward youth registry and course calendar published in Year 1':
+    'पहिलो वर्षमा वडा युवा अभिलेख र तालिम पात्रो प्रकाशित गरिनेछ',
+  'Working age, especially 40 and above': '<strong>काम गर्ने उमेरका, विशेष गरी ४० वर्षभन्दा माथिका</strong>',
+  'Local jobs and farm income, childcare support, annual BP and sugar screening camps, help to renew health insurance, and housing programme support':
+    'स्थानीय रोजगारी र खेती आम्दानी, बच्चा हेरचाह सहयोग, वार्षिक ब्लड प्रेसर र सुगर परीक्षण शिविर, स्वास्थ्य बीमा नवीकरणमा सहयोग, र आवास कार्यक्रम सहयोग',
+  'Screening camps in all nine wards in the first year':
+    'पहिलो वर्षमा सबै नौ वटै वडामा परीक्षण शिविर',
+  'Seniors aged 60 and above': '<strong>६० वर्ष र माथिका ज्येष्ठ नागरिक</strong>',
+  'Social security allowance facilitation, home health visits and medicine delivery, annual senior health check, accessible ward counters, and regular social and day-care activities':
+    'सामाजिक सुरक्षा भत्ता प्रक्रियामा सहयोग, घरमा स्वास्थ्य भ्रमण र औषधि पुर्‍याउने सेवा, वार्षिक ज्येष्ठ नागरिक स्वास्थ्य जाँच, पहुँचयोग्य वडा काउन्टर, र नियमित सामाजिक तथा दिनभर हेरचाह गतिविधि',
+  'Ward list of residents aged 60 and above drawn in Year 1 with health volunteers':
+    'पहिलो वर्षमा स्वास्थ्य स्वयंसेवकहरूसँग मिलेर ६० वर्ष र माथिका बासिन्दाको वडा सूची बनाइनेछ',
+  "Age bands overlap and change, so ward teams will register each household's actual needs during the Year 1 baseline, not just the age on paper.":
+    'उमेरका सीमा पक्का छैनन् र उमेर बढ्दै जाँदा आवश्यकता पनि बदलिन्छ, त्यसैले वडा टोलीहरूले पहिलो वर्षको आधार तथ्याङ्क सङ्कलन गर्दा कागजमा भएको उमेर मात्र होइन, हरेक परिवारको वास्तविक आवश्यकता दर्ता गर्नेछन्।',
 
   /* wards table */
   'Ward by ward': 'वडैपिच्छे',
@@ -301,11 +365,11 @@ var NE = {
   'First focus': 'पहिलो प्राथमिकता',
   'First action': 'पहिलो काम',
   'Ward 1, Bayarghari': '<strong>वडा नं. १</strong>, बयरघारी',
-  'Market town services': 'बजार सहर सेवा',
+  'Market town services': 'बजार क्षेत्रको सेवा',
   'Collection-point feasibility; bazaar drainage and waste routes': 'सङ्कलन केन्द्र सम्भाव्यता, बजार नाला र फोहोर मार्गहरू',
   'Ward 2': 'वडा नं. २',
   'Skills and schooling': 'सीप र विद्यालय',
-  'Host a ward skills hub at the local school; adult-literacy evening class': 'स्थानीय विद्यालयमा वडा सीप केन्द्र राख्ने, वयस्क साक्षरता साँझ कक्षा',
+  'Host a ward skills hub at the local school; adult-literacy evening class': 'स्थानीय विद्यालयमा वडा सीप केन्द्र राख्ने, वयस्क साक्षरता साँझको कक्षा',
   'Ward 3': 'वडा नं. ३',
   'Remote access': 'टाढाको पहुँच',
   'Assessed first for road ranking, health outreach and water repair': 'सडक क्रमबद्धता, स्वास्थ्य पहुँच र पानी मर्मतका लागि सबैभन्दा पहिले मूल्याङ्कन',
@@ -334,11 +398,11 @@ var NE = {
   'Implementation': 'कार्यान्वयन',
   'Five year plan': 'पाँच वर्षे योजना',
   'Year 1 (2084-85), Foundations and baselines. Publish the road master-plan ranking and the current budget/project list. Ward meetings in all nine wards; publish baselines (insurance coverage, homestay survey, unemployed registry update). Start evening literacy in three wards, homestay registration around Swarek and Tamuko, Tamuko trail marking, price-board/SMS service, and the Swarek safety conversation with operators. Tender the basic citizen-service system openly.':
-    '<span class="yr">पहिलो वर्ष (२०८४/८५), जग र आधार तथ्याङ्क।</span><p>सडक गुरुयोजना क्रमबद्धता र हालको बजेट तथा परियोजना सूची प्रकाशन गर्नुहोस्। सबै नौ वटै वडामा वडा बैठकहरू, आधार तथ्याङ्क प्रकाशन (बीमा कभरेज, होमस्टे सर्वेक्षण, बेरोजगार अभिलेख अद्यावधिक)। तीन वडामा साँझ साक्षरता कक्षा, स्वरेक र तामुको वरिपरि होमस्टे दर्ता, तामुको बाटो चिन्ह लगाउने काम, मूल्य बोर्ड र एसएमएस सेवा, र सञ्चालकहरूसँग स्वरेक सुरक्षा छलफल सुरु गर्नुहोस्। आधारभूत नागरिक सेवा प्रणाली खुला ठेक्काबाट दिनुहोस्।</p>',
+    '<span class="yr">पहिलो वर्ष (२०८४/८५), जग र आधार तथ्याङ्क।</span><p>सडक गुरुयोजना क्रमबद्धता र हालको बजेट तथा परियोजना सूची प्रकाशन गर्नुहोस्। सबै नौ वटै वडामा वडा बैठकहरू, आधार तथ्याङ्क प्रकाशन (बीमा कभरेज, होमस्टे सर्वेक्षण, बेरोजगार अभिलेख अद्यावधिक)। तीन वडामा साँझको साक्षरता कक्षा, स्वरेक र तामुको वरिपरि होमस्टे दर्ता, तामुको बाटो चिन्ह लगाउने काम, मूल्य बोर्ड र एसएमएस सेवा, र सञ्चालकहरूसँग स्वरेक सुरक्षा छलफल सुरु गर्नुहोस्। आधारभूत नागरिक सेवा प्रणाली खुला ठेक्काबाट दिनुहोस्।</p>',
   'Years 2-3 (2085-87), Build what Year 1 proved. Collection points where feasibility passed; health-post records and medicine-stock tracking in all nine posts; insurance enrolment drive with renewal reminders; skills hubs running; remote-work hub decision after feasibility; flood-sensor pilot judged after one monsoon; three-day tourism circuit launched with Pokhara operators.':
     '<span class="yr">वर्ष २ देखि ३ (२०८५ देखि २०८७), पहिलो वर्षले प्रमाणित गरेको निर्माण गर्नुहोस्।</span><p>सम्भाव्यता पास भएका ठाउँमा सङ्कलन केन्द्रहरू, सबै नौ वटा स्वास्थ्यचौकीमा स्वास्थ्य अभिलेख र औषधि स्टक ट्र्याकिङ, नवीकरण सम्झाइ सहित बीमा भर्ना अभियान, सीप केन्द्रहरू सञ्चालन, सम्भाव्यता अध्ययनपछि रिमोट-वर्क हबबारे निर्णय, एउटा वर्षायामपछि मूल्याङ्कन गरिने बाढी सेन्सर परीक्षण, पोखरा सञ्चालकहरूसँग तीन दिने पर्यटन सर्किट सुरुवात।</p>',
   'Years 4-5 (2087-89), Expand or stop, on evidence. Scale only what met its measures (homestays toward the 50 aim, adult learners toward 1,000 cumulative, digital-work placements toward 300). Publish a full term review ward by ward, what was promised, what was spent, what worked, before the next election, so voters judge a record, not a slogan.':
-    '<span class="yr">वर्ष ४ देखि ५ (२०८७ देखि २०८९), प्रमाणका आधारमा विस्तार वा बन्द गर्नुहोस्।</span><p>मापदण्ड पूरा गरेका मात्र बढाउनुहोस् (होमस्टे ५० को उद्देश्यतिर, वयस्क सिकारु कुल १,००० तिर, डिजिटल काम ३०० तिर)। अर्को निर्वाचनअघि वडैपिच्छे पूर्ण कार्यकाल समीक्षा प्रकाशित गर्नुहोस्, के वाचा गरिएको थियो, कति खर्च भयो, के काम गर्‍यो, ताकि मतदाताले नारा होइन, रेकर्ड मूल्याङ्कन गर्न सकून्।</p>',
+    '<span class="yr">वर्ष ४ देखि ५ (२०८७ देखि २०८९), प्रमाणका आधारमा विस्तार वा बन्द गर्नुहोस्।</span><p>मापदण्ड पूरा गरेका मात्र बढाउनुहोस् (होमस्टे ५० को उद्देश्यतिर, वयस्क शिक्षार्थी कुल १,००० तिर, डिजिटल काम ३०० तिर)। अर्को निर्वाचनअघि वडैपिच्छे पूर्ण कार्यकाल समीक्षा प्रकाशित गर्नुहोस्, के वाचा गरिएको थियो, कति खर्च भयो, के काम गर्‍यो, ताकि मतदाताले नारा होइन, रेकर्ड मूल्याङ्कन गर्न सकून्।</p>',
   'Targets on this page are proposals, measured from Year 1 baselines. Where a target depends on another level of government (national programme funds, CAAN permits, provincial roads), the responsible office is named in each sector and the municipality\'s part is preparation and follow-up.':
     '<strong>यो पृष्ठका लक्ष्यहरू प्रस्ताव हुन्, पहिलो वर्षका आधार तथ्याङ्कबाट नापिने छन्।</strong> जहाँ लक्ष्य अर्को तहको सरकारमा भर पर्छ (राष्ट्रिय कार्यक्रम कोष, CAAN अनुमति, प्रदेश सडक), त्यहाँ जिम्मेवार कार्यालय हरेक क्षेत्रमा नाम दिइएको छ र नगरपालिकाको भाग भनेको तयारी र फलो-अप हो।',
 
@@ -348,7 +412,7 @@ var NE = {
   'A development-phase municipality should spend mostly on building and maintaining things, not on running the office. The rule for this term: capital/development spending above 60%, recurrent spending below 40%. Checked every year in the published accounts.':
     'विकास चरणमा रहेको नगरपालिकाले कार्यालय चलाउनेभन्दा निर्माण र मर्मतमा बढी खर्च गर्नुपर्छ। यस अवधिको नियम: पूँजीगत र विकास खर्च ६० प्रतिशतभन्दा माथि, नियमित खर्च ४० प्रतिशतभन्दा तल। प्रकाशित खातामा हरेक वर्ष जाँच गरिनेछ।',
   "Tourism's share is raised to 8-10% (from the 3-5% in earlier drafts), taken mainly from the digital line, because paragliding and homestays may be Bheerkot's strongest local economy. The table below gives proposed shares, not rupee amounts: the municipality's actual approved budget total will be inserted here once confirmed from the municipal budget book, no total is quoted on this page until then.":
-    'पर्यटनको हिस्सा ८ देखि १० प्रतिशतमा बढाइएको छ (अघिल्ला मसौदाको ३ देखि ५ प्रतिशतबाट), मुख्य रूपमा डिजिटल लाइनबाट लिइएको, किनभने प्याराग्लाइडिङ र होमस्टे भीरकोटको सबैभन्दा बलियो स्थानीय अर्थतन्त्र हुन सक्छ। तलको तालिकाले रुपैयाँ रकम होइन, प्रस्तावित हिस्सा दिन्छ: नगरपालिकाको वास्तविक स्वीकृत बजेटको जम्मा नगरपालिका बजेट किताबबाट पुष्टि भएपछि यहाँ राखिनेछ, त्यतिन्जेल यस पृष्ठमा कुनै जम्मा उद्धृत गरिएको छैन।',
+    'पर्यटनको हिस्सा ८ देखि १० प्रतिशतमा बढाइएको छ (अघिल्ला मस्यौदाको ३ देखि ५ प्रतिशतबाट), मुख्य रूपमा डिजिटल लाइनबाट लिइएको, किनभने प्याराग्लाइडिङ र होमस्टे भीरकोटको सबैभन्दा बलियो स्थानीय अर्थतन्त्र हुन सक्छ। तलको तालिकाले रुपैयाँ रकम होइन, प्रस्तावित हिस्सा दिन्छ: नगरपालिकाको वास्तविक स्वीकृत बजेटको जम्मा नगरपालिका बजेट किताबबाट पुष्टि भएपछि यहाँ राखिनेछ, त्यतिन्जेल यस पृष्ठमा कुनै जम्मा उद्धृत गरिएको छैन।',
   'Spending area': 'खर्च क्षेत्र',
   'Proposed share': 'प्रस्तावित हिस्सा',
   'Main funding source': 'मुख्य खर्चको स्रोत',
@@ -360,7 +424,7 @@ var NE = {
   'Youth employment and enterprise': '<strong>युवा रोजगारी र उद्यम</strong>',
   'Tourism: Swarek, homestays, circuit': '<strong>पर्यटन: स्वरेक, होमस्टे, सर्किट</strong>',
   'Administration (capped)': '<strong>प्रशासन (सीमित)</strong>',
-  'Municipality; province/federal for larger roads': 'नगरपालिका, ठुला सडकका लागि प्रदेश र संघ',
+  'Municipality; province/federal for larger roads': 'नगरपालिका, ठूला सडकका लागि प्रदेश र संघ',
   'Municipality; federal teacher grants': 'नगरपालिका, संघीय शिक्षक अनुदान',
   'Municipality; cooperatives; provincial schemes': 'नगरपालिका, सहकारी, प्रदेश योजना',
   'Municipality (open tender); province/federal support': 'नगरपालिका (खुला ठेक्का), प्रदेश र संघ सहयोग',
@@ -369,7 +433,7 @@ var NE = {
   'Municipality; province tourism board; private operators': 'नगरपालिका, प्रदेश पर्यटन बोर्ड, निजी सञ्चालक',
   'Municipality': 'नगरपालिका',
   'Shares sum to roughly 100% across the ranges shown. Every tender, contractor and payment under this budget will be published (Sector 7). Insurance-premium support for the poorest households (Sector 5) comes from the health line only after costing and budget approval.':
-    'देखाइएका दायराहरूमा हिस्सा करिब १०० प्रतिशत हुन पुग्छ। यस बजेटअन्तर्गत हरेक ठेक्का, ठेकेदार र भुक्तानी प्रकाशित गरिनेछ (क्षेत्र ७)। गरिबभन्दा गरिब परिवारका लागि बीमा प्रिमियम सहयोग (क्षेत्र ५) लागत हिसाब र बजेट स्वीकृत भएपछि मात्र स्वास्थ्य लाइनबाट आउनेछ।',
+    'देखाइएका दायराहरूमा हिस्सा जोड्दा करिब १०० प्रतिशत हुन आउँछ। यस बजेटअन्तर्गत हरेक ठेक्का, ठेकेदार र भुक्तानी प्रकाशित गरिनेछ (क्षेत्र ७)। गरिबभन्दा गरिब परिवारका लागि बीमा प्रिमियम सहयोग (क्षेत्र ५) लागत हिसाब र बजेट स्वीकृत भएपछि मात्र स्वास्थ्य लाइनबाट आउनेछ।',
 
   /* facts */
   'Facts and sources': 'तथ्य र स्रोत',
@@ -389,8 +453,8 @@ var NE = {
   'Municipality brief introduction': 'नगरपालिकाको संक्षिप्त परिचय',
   'Declared as a municipality': 'नगरपालिका घोषणा',
   '1 Ashoj 2072 BS (18 September 2015)': '<strong>२०७२ असोज १ गते</strong> (१८ सेप्टेम्बर २०१५)',
-  'Municipality (Nepali page: २०७२ असोज १ गते). Its English page mistranslates this as “1st October 2072”, the BS date is the correct one.':
-    'नगरपालिका (नेपाली पृष्ठ: २०७२ असोज १ गते)। यसको अङ्ग्रेजी पृष्ठले यसलाई “१ अक्टोबर २०७२” भनेर गलत अनुवाद गरेको छ, विक्रम संवत्को मिति नै सही हो।',
+  'Municipality (Nepali page: २०७२ असोज १ गते). Its English page mistranslates this as “1st October 2072”; the BS date is the correct one.':
+    'नगरपालिका (नेपाली पृष्ठ: २०७२ असोज १ गते)। यसको अङ्ग्रेजी पृष्ठले यसलाई “१ अक्टोबर २०७२” भनेर गलत अनुवाद गरेको छ। विक्रम संवत्को मिति नै सही हो।',
   'Literacy rate (2021)': 'साक्षरता दर (सन् २०२१)',
   '82.87%, male 90.75%, female 76.46%': '<strong>८२.८७%</strong>, पुरुष ९०.७५%, महिला ७६.४६%',
   'NSO Statistical Year Book 2025, Table 1.7': 'राष्ट्रिय तथ्याङ्क कार्यालय तथ्याङ्क पुस्तक २०२५, तालिका १.७',
@@ -414,13 +478,59 @@ var NE = {
     'सबै ७५३ स्थानीय तहका रोजगारी सेवा केन्द्रमार्फत रोजगारी कार्यक्रम (राष्ट्रिय रोजगारी प्रवर्धन कार्यक्रम निर्देशिका, २०८२, प्रधानमन्त्री रोजगार कार्यक्रमको उत्तराधिकारी), सबै स्थानीय तहमा स्वास्थ्य बीमा, गण्डकीमा आर्थिक वर्ष २०८०/८१ मा सक्रिय परिवार कभरेज ४३ प्रतिशत',
   'Ministry of Labour announcement (Dec 2025), via Rising Nepal; MoHP Annual Health Report 2080/81':
     'श्रम मन्त्रालयको घोषणा (डिसेम्बर २०२५), राइजिङ नेपालमार्फत, स्वास्थ्य मन्त्रालय वार्षिक स्वास्थ्य रिपोर्ट २०८०/८१',
-  'Not verified, therefore not claimed: ward-level population/altitude/readiness figures, honey or crop prices, paragliding-linked anecdotes, a municipal carbon-forestry notification or rate, the total municipal budget in rupees, and the exact 2084 election date. If a source is found, the figure will be added with its citation, until then it stays out.':
-    '<strong>प्रमाणित नभएको, त्यसैले वाचा नगरिएको:</strong> वडा स्तरका जनसङ्ख्या, उचाइ र तयारी तथ्याङ्क, मह वा बालीको मूल्य, प्याराग्लाइडिङसँग जोडिएका सुनेका कुरा, नगरपालिका कार्बन वनसम्बन्धी सूचना वा दर, रुपैयाँमा नगरपालिका बजेटको जम्मा रकम, र निर्वाचन २०८४ को ठ्याक्कै मिति। स्रोत भेटिएमा तथ्याङ्क स्रोतसहित थपिनेछ, त्यतिन्जेल यो बाहिरै रहनेछ।',
+  'Public housing programmes': 'सार्वजनिक आवास कार्यक्रम',
+  'Janata Awas housing under provinces; Safe Citizen Housing grant to replace thatched roofs, priority to seniors, single women and persons with disabilities':
+    'प्रदेशअन्तर्गत जनता आवास, खरको छाना फेर्न संघीय सुरक्षित नागरिक आवास अनुदान, ज्येष्ठ नागरिक, एकल महिला र अपाङ्गता भएका व्यक्तिहरूलाई पहिलो प्राथमिकता',
+  'Ministry of Urban Development programme documents; Himalayan Times reports (2022)':
+    'सहरी विकास मन्त्रालयका कार्यक्रम कागजातहरू, हिमालयन टाइम्सका रिपोर्टहरू (सन् २०२२)',
+  'Basic hospitals in local levels': 'स्थानीय तहमा आधारभूत अस्पताल',
+  'Federal programme for 5 to 15-bed basic hospitals in local levels lacking hospitals; staffing and equipment must be planned with the building':
+    'अस्पताल नभएका स्थानीय तहमा ५ देखि १५ बेडका आधारभूत अस्पतालका लागि संघीय कार्यक्रम, कर्मचारी र उपकरण भवनसँगै योजना बनाइनुपर्छ',
+  'Ministry of Health and Population programme reports; Republica review (July 2026)':
+    'स्वास्थ्य तथा जनसङ्ख्या मन्त्रालयका कार्यक्रम रिपोर्टहरू, रिपब्लिकाको समीक्षा (जुलाई २०२६)',
+  'Not verified, therefore not claimed: ward-level population/altitude/readiness figures, honey or crop prices, paragliding-linked anecdotes, a municipal carbon-forestry notification or rate, the total municipal budget in rupees, and the exact 2084 election date. If a source is found, the figure will be added with its citation; until then it stays out.':
+    '<strong>प्रमाणित नभएको, त्यसैले वाचा नगरिएको:</strong> वडा स्तरका जनसङ्ख्या, उचाइ र तयारी तथ्याङ्क, मह वा बालीको मूल्य, प्याराग्लाइडिङसँग जोडिएका सुनेका कुरा, नगरपालिका कार्बन वनसम्बन्धी सूचना वा दर, रुपैयाँमा नगरपालिका बजेटको जम्मा रकम, र निर्वाचन २०८४ को ठ्याक्कै मिति। स्रोत भेटिएमा तथ्याङ्क स्रोतसहित थपिनेछ; त्यतिन्जेल यो बाहिरै रहनेछ।',
+
+  /* campaign dashboard, visits, posts, centres */
+  'Campaign updates': 'अभियान अपडेट',
+  'Ward visits': 'वडा भ्रमण',
+  'Posts': 'लेखहरू',
+  'Centres & map': 'केन्द्र र नक्सा',
+  'Campaign dashboard': 'अभियान ड्यासबोर्ड',
+  'This small dashboard counts what is published on this page: planned ward visits, announced dates, and short posts. Numbers update when the campaign data file is updated.':
+    'यो सानो ड्यासबोर्डले यस पृष्ठमा प्रकाशित भएका कुरा गन्छ: योजनामा रहेका वडा भ्रमण, घोषणा भएका मिति, र छोटा लेखहरू। अभियानको तथ्याङ्क फाइल अपडेट भएपछि सङ्ख्या पनि अपडेट हुन्छ।',
+  'Wards in visit plan': 'भ्रमण योजनाका वडाहरू',
+  'Visit dates announced': 'घोषणा भएका भ्रमण मिति',
+  'Posts published': 'प्रकाशित लेखहरू',
+  'Sectors in the plan': 'योजनाका क्षेत्रहरू',
+  'Visit plan': 'भ्रमण योजना',
+  'Ward, village and tole visits': 'वडा, गाउँ र टोल भ्रमण',
+  'Sagar Thapa (Dolphin) will visit every ward, and villages and toles within them, before the election. Dates are published here only after they are fixed with local people. No date is shown until it is confirmed.':
+    'सागर थापा (डल्फिन) ले निर्वाचनअघि हरेक वडा, र त्यसभित्रका गाउँ र टोलहरूमा भ्रमण गर्नेछन्। मितिहरू स्थानीय मान्छेसँग तय भएपछि मात्र यहाँ प्रकाशित गरिनेछन्। पक्का नभएको मिति देखाइनेछैन।',
+  'Place': 'ठाउँ',
+  'Visit focus': 'भ्रमणको विषय',
+  'Planned date': 'योजनाबद्ध मिति',
+  'Status': 'अवस्था',
+  'To request a visit to your village or tole, write your ward and place in Your ward priority below.':
+    'आफ्नो गाउँ वा टोलको भ्रमण अनुरोध गर्न, तलको <a href="#input">तपाईंको वडाको प्राथमिकता</a> मा आफ्नो वडा र ठाउँ लेख्नुहोस्।',
+  'Small campaign posts': 'अभियानका छोटा लेख',
+  'Short updates from the campaign trail and from the plan. Posts are prepared in the local candidate dashboard and published here with the campaign data file.':
+    'अभियान यात्राबाट र योजनाबाट छोटा अपडेटहरू। लेखहरू स्थानीय उम्मेदवार ड्यासबोर्डमा तयार गरेर अभियान तथ्याङ्क फाइलमार्फत यहाँ प्रकाशित गरिन्छन्।',
+  'Election centre and map': 'निर्वाचन केन्द्र र नक्सा',
+  'Campaign contact centre': 'अभियान सम्पर्क केन्द्र',
+  'A contact point is planned at Bayarghari, Ward 1, the municipality headquarters bazaar. Exact office location and hours will be published here once fixed.':
+    'वडा नं. १, बयरघारीमा सम्पर्क केन्द्रको योजना छ, त्यो नगरपालिकाको मुख्यालय बजार हो। ठ्याक्कै कार्यालयको ठाउँ र समय तय भएपछि यहाँ प्रकाशित गरिनेछ।',
+  'Election-day polling centres are decided by the Election Commission of Nepal, not by any candidate. Official lists will be linked here when announced.':
+    'निर्वाचन दिनका मतदान केन्द्रहरू कुनै उम्मेदवारले होइन, नेपाल निर्वाचन आयोगले तय गर्छ। आधिकारिक सूची घोषणा भएपछि यहाँ जोडिनेछ।',
+  'Map: Bayarghari': 'नक्सा: बयरघारी',
+  'Bayarghari, headquarters of Bheerkot Municipality, shown on OpenStreetMap. Open larger map':
+    'भीरकोट नगरपालिकाको मुख्यालय बयरघारी, OpenStreetMap मा देखाइएको। <a href="https://www.openstreetmap.org/#map=14/28.0322/83.7857" target="_blank" rel="noopener noreferrer">ठूलो नक्सा खोल्नुहोस्</a>',
+  'Candidate dashboard (local file)': 'उम्मेदवार ड्यासबोर्ड (स्थानीय फाइल)',
 
   /* ward input form */
   'Your turn': 'तपाईंको पालो',
-  "A road that washes out, a health post without medicine, a water scheme that runs dry, the Year 1 ward meetings will rank these in public. Use the form below to put your ward's first problem on record for discussion. (This draft page does not store or send submissions; on the live campaign page the same note will go to the ward team with a receipt number.)":
-    'बग्ने सडक, औषधि नभएको स्वास्थ्यचौकी, सुकेको पानी योजना, पहिलो वर्षका वडा बैठकहरूले यसलाई सार्वजनिक रूपमा क्रमबद्ध गर्नेछन्। तलको फारम प्रयोग गरेर आफ्नो वडाको पहिलो समस्यालाई छलफलका लागि अभिलेखमा राख्नुहोस्। (यो मसौदा पृष्ठले निवेदनहरू भण्डारण वा पठाउँदैन, लाइभ अभियान पृष्ठमा यही टिप्पणी दर्ता नम्बरसहित वडा टोलीकहाँ जानेछ।)',
+  "A road that washes out, a health post without medicine, a water scheme that runs dry: the Year 1 ward meetings will rank these in public. Use the form below to put your ward's first problem on record for discussion. (This draft page does not store or send submissions; on the live campaign page the same note will go to the ward team with a receipt number.)":
+    'बग्ने सडक, औषधि नभएको स्वास्थ्यचौकी, सुकेको पानी योजना: पहिलो वर्षका वडा बैठकहरूले यसलाई सार्वजनिक रूपमा क्रमबद्ध गर्नेछन्। तलको फारम प्रयोग गरेर आफ्नो वडाको पहिलो समस्यालाई छलफलका लागि अभिलेखमा राख्नुहोस्। (यो मस्यौदा पृष्ठले निवेदनहरू भण्डारण वा पठाउँदैन, लाइभ अभियान पृष्ठमा यही टिप्पणी दर्ता नम्बरसहित वडा टोलीकहाँ जानेछ।)',
   'Your name (optional)': 'तपाईंको नाम (ऐच्छिक)',
   'Ward': 'वडा',
   "Your ward's first priority *": 'तपाईंको वडाको पहिलो प्राथमिकता *',
@@ -448,6 +558,8 @@ var NE = {
 var NE_LABELS = {
   'Focus': 'प्राथमिकता',
   'First action': 'पहिलो काम',
+  'Main services': 'मुख्य सेवा',
+  'First step': 'पहिलो कदम',
   'Share': 'हिस्सा',
   'Main funding source': 'मुख्य खर्चको स्रोत',
   'Figure': 'तथ्याङ्क',
@@ -464,7 +576,7 @@ var NE_META = 'भीरकोट नगरपालिकाका लागि
 
 function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
 
-var SELECTOR = '.nav-brand, .note, .nav-links a, .toc a, h1, h2, h3, h4, h5, p, li, td, th, label, option, .go, .kv .v, .kv .k, footer a, .bottom-bar a, .fact-row span, form button';
+var SELECTOR = '.skip-link, .nav-brand, .note, .nav-links a, .toc a, h1, h2, h3, h4, h5, p, li, td, th, label, option, .go, .kv .v, .kv .k, footer a, .bottom-bar a, .fact-row span, form button';
 
 function collect() {
   var all = Array.prototype.slice.call(document.querySelectorAll(SELECTOR));

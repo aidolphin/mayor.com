@@ -1,0 +1,39 @@
+{
+  "note": "Campaign data edited in the separate /dashboard/ area, then this file is replaced and published. Visit dates stay empty until fixed with local people; never guess a date.",
+  "visits": [
+    { "ward": 1, "place_en": "Bayarghari", "place_ne": "बयरघारी", "focus_en": "Campaign contact centre and market-town meeting", "focus_ne": "सम्पर्क केन्द्र र बजार क्षेत्रको बैठक", "date": "", "status": "to-announce" },
+    { "ward": 2, "place_en": "Ward office area", "place_ne": "वडा कार्यालय क्षेत्र", "focus_en": "Skills hub and school visit", "focus_ne": "सीप केन्द्र र विद्यालय भ्रमण", "date": "", "status": "to-announce" },
+    { "ward": 3, "place_en": "Ward office area", "place_ne": "वडा कार्यालय क्षेत्र", "focus_en": "Remote-access listening visit: roads, health outreach, water", "focus_ne": "टाढाको पहुँच सुन्ने भ्रमण: सडक, स्वास्थ्य पहुँच, पानी", "date": "", "status": "to-announce" },
+    { "ward": 4, "place_en": "Ward office area", "place_ne": "वडा कार्यालय क्षेत्र", "focus_en": "Farm access and collection-point talk", "focus_ne": "खेती पहुँच र सङ्कलन केन्द्र छलफल", "date": "", "status": "to-announce" },
+    { "ward": 5, "place_en": "Swarek", "place_ne": "स्वरेक", "focus_en": "Swarek safety, local sky jobs and homestay meeting", "focus_ne": "स्वरेक सुरक्षा, स्थानीय आकाश रोजगारी र होमस्टे बैठक", "date": "", "status": "to-announce" },
+    { "ward": 6, "place_en": "Ward office area", "place_ne": "वडा कार्यालय क्षेत्र", "focus_en": "Water scheme repair and school support visit", "focus_ne": "पानी योजना मर्मत र विद्यालय सहयोग भ्रमण", "date": "", "status": "to-announce" },
+    { "ward": 7, "place_en": "Khilung", "place_ne": "खिलुङ", "focus_en": "Heritage and Khilung Kalika temple area visit", "focus_ne": "सम्पदा र खिलुङ कालिका मन्दिर क्षेत्र भ्रमण", "date": "", "status": "to-announce" },
+    { "ward": 8, "place_en": "Tamuko", "place_ne": "तामुको", "focus_en": "Tamuko Lake trail and homestay meeting", "focus_ne": "तामुको ताल बाटो र होमस्टे बैठक", "date": "", "status": "to-announce" },
+    { "ward": 9, "place_en": "Narayangiri", "place_ne": "नारायणगिरी", "focus_en": "Narayangiri Temple and heritage circuit visit", "focus_ne": "नारायणगिरी मन्दिर र सम्पदा सर्किट भ्रमण", "date": "", "status": "to-announce" }
+  ],
+  "posts": [
+    {
+      "date": "2026-12-12",
+      "title_en": "First, honesty about the job",
+      "title_ne": "पहिले, कामबारे इमानदारी",
+      "body_en": "A mayor cannot build national highways, change the national curriculum, or issue paragliding permits. This plan says so openly, then treats the municipality's job as preparing the case, the design and the local share. Voters can check every promise against that line.",
+      "body_ne": "नगरप्रमुखले राष्ट्रिय राजमार्ग बनाउन, राष्ट्रिय पाठ्यक्रम बदल्न वा प्याराग्लाइडिङ अनुमति दिन सक्नुहुन्न। यो योजनाले त्यो खुला रूपमा भन्छ, अनि नगरपालिकाको काम प्रस्ताव, डिजाइन र स्थानीय हिस्सा तयार गर्नु हो भन्छ। मतदाताले हरेक वाचालाई यही सीमासँग तुलना गरेर जाँच्न सक्छन्।"
+    },
+    {
+      "date": "2026-12-12",
+      "title_en": "Work at home, care close to home",
+      "title_ne": "घर नजिकै काम, नजिकै उपचार",
+      "body_en": "By 2089, a young person in Bheerkot should be able to build a life at home, and a family should get care and documents without travelling far. That is why the plan starts with ward work, skills hubs, insurance help and services at the ward office.",
+      "body_ne": "सन् २०८९ सम्ममा भीरकोटका युवाले घरैबाट आफ्नो भविष्य बनाउन सकून्, र परिवारले टाढा नगई उपचार र कागजातको काम पाओस्। त्यसैले यो योजना वडाको काम, सीप केन्द्र, बीमा सहयोग र वडा कार्यालयको सेवाबाट सुरु हुन्छ।"
+    }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/quantumleaf/",
+    "instagram": "https://www.instagram.com/quantumleaf.ai/",
+    "linkedin": "https://www.linkedin.com/in/dolphin-st-4514852aa/",
+    "github": "https://github.com/aidolphin",
+    "youtube": "",
+    "tiktok": "",
+    "x": ""
+  }
+}
